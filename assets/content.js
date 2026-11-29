@@ -1603,5 +1603,67 @@ MP.PHOTOS={
  cards.forEach(function(c){var a=MP.ARTICLES[c.id];a.related=a.related.filter(function(r){return MP.LIB.some(function(x){return x.id===r})})});
 })();
 /* PREVIEWS-WEEK:END */
+/* PREVIEWS-WEEK:BEGIN 2026-11-30 */
+/* ===== Weekly matchup previews (Sunday run). One short, sourced preview per SMU event on the home "Upcoming games" ribbon for
+   Mon. Nov. 30 to Sun. Dec. 6, 2026. Every fact comes from the pages in that article's sources list (SMU Athletics first, then the
+   opponent's official site), checked Nov. 29, 2026, before Sunday's women's basketball game against Virginia, so SMU's women's
+   basketball record (7-2) is as of Saturday. No quotes, no injuries, no recruits. Byline SMU+ Staff.
+   expires = start time (ISO, Central), from SMU's schedules (Georgia lists 9:15 p.m. ET and Syracuse 2 p.m. ET, the same times).
+   real:true + sport + the opponent's name in the title or summary put each preview in its game page's Preview card, so each summary
+   names only its own opponent. Skipped: men's soccer's NCAA quarterfinal (Dec. 4-5 at Washburne) because SMU still lists the
+   opponent as the North Carolina/South Carolina winner with no date or time set; track and field's LeTourneau and Sharon
+   Colyear-Danville meets (multi-team). No football or volleyball game is on SMU's schedules this week.
+   Earlier weeks' blocks above stay; their cards have all expired or expire before these. ===== */
+(function(){var MP=window.MP;if(!MP||!MP.LIB||!MP.ARTICLES)return;
+ var S='https://smumustangs.com/sports/',N='https://smumustangs.com/news/2026/',IDS=[];
+ function P(sport,id,label,title,desc,big,tone,expires,art){IDS.push(id);
+  MP.ARTICLES[id]=Object.assign({by:'SMU+ Staff',date:'Nov. 29, 2026',sourced:true},art);
+  return {id:id,t:'article',cat:'insider',sport:sport,label:label,title:title,desc:desc,dur:'1 min read',lock:false,tone:tone,big:big,isNew:true,real:true,expires:expires}}
+ var MBBS=["SMU Athletics 2026-27 men's basketball schedule",S+'mens-basketball/schedule/2026-27'],
+     MBBU=['SMU Athletics: Utah State 93, SMU 59 (Nov. 25)',N+'11/25/mens-basketball-mustangs-fall-to-utah-state-in-palm-desert'],
+     MBBL=['SMU Athletics: No. 20 LSU 95, SMU 86 (OT) (Nov. 26)',N+'11/26/mens-basketball-smu-falls-in-ot-to-no-20-lsu-95-86'],
+     WBBS=["SMU Athletics 2026-27 women's basketball schedule",S+'womens-basketball/schedule/2026-27'],
+     WBBM=['SMU Athletics: Memphis 78, SMU 69, with team and player notes (Nov. 25)',N+'11/25/womens-basketball-hagans-jr-scores-27-as-mustangs-fall-to-memphis-in-frisco'],
+     WBBC=["SMU Athletics: SMU 67, Saint Mary's 49 (Nov. 23)",N+'11/23/womens-basketball-mustangs-use-dominant-first-half-to-cruise-to-a-67-49-win-over-saint-mary-s'],
+     WBBN=['SMU Athletics game notes: Virginia (Nov. 27)',N+'11/27/womens-basketball-mustangs-host-virginia-in-acc-opener-on-sunday-5-pm'];
+ var cards=[
+ P('mens-basketball','preview-mbb-stephen-f-austin',"Men's Basketball · Preview","Men's basketball vs. Stephen F. Austin: back home at Moody",
+  "Stephen F. Austin is 6-1 and won the Paradise Jam title in the Virgin Islands. Tue., 7 p.m. CT, Moody Coliseum, ACCNX.",'6-1','blue','2026-12-01T19:00:00-06:00',
+  {sources:[MBBL,MBBU,MBBS,["Stephen F. Austin Athletics 2026-27 men's basketball schedule",'https://sfajacks.com/sports/mens-basketball/schedule'],["SFA Athletics: SFA wins Paradise Jam title (Nov. 23)",'https://sfajacks.com/news/2026/11/23/mens-basketball-scurry-chotikavanic-hit-late-threes-as-sfa-wins-paradise-jam-title']],
+   dek:'Tue., Dec. 1 · 7 p.m. CT · Moody Coliseum, Dallas · ACCNX · Radio: SMU App, The Varsity Network, SiriusXM.',related:['preview-mbb-depaul','preview-mbb-lsu','preview-mbb-utah-state'],body:[
+   "SMU comes home 6-2 after two losses at the Acrisure Series in Palm Desert, Calif. The Mustangs won their first six games, all at Moody, then lost 93-59 to unbeaten Utah State on Nov. 25 and 95-86 in overtime to No. 20 LSU on Thanksgiving night.",
+   "Against LSU, Oziyah Sellers scored 25, Rowan Brumbaugh added 18 points and a career-high 12 assists, and Jaden Toombs had 17 points and eight rebounds. Jaylin Stewart's two free throws in the final 3.5 seconds of regulation forced overtime. Against Utah State, Cameron Lomax led SMU with 13 points off the bench.",
+   "Stephen F. Austin is 6-1. The Lumberjacks beat Lyon 120-61 and Texas Lutheran 89-32 at home, won 76-71 at Abilene Christian and lost 81-78 in overtime to Rice. They then won three games in four days at the Paradise Jam in St. Thomas, beating Indiana State 86-76, Temple 72-70 and previously unbeaten Utah Valley 77-72 in the title game, when they forced 20 turnovers. After Dallas, SFA hosts East Texas A&M on Dec. 5."]}),
+ P('womens-basketball','preview-wbb-georgia',"Women's Basketball · Preview","Women's basketball vs. Georgia: the SEC/ACC Challenge at Moody",
+  "Georgia is 7-3 after going 1-2 at the Cancun Challenge, including a 74-69 overtime loss to Oregon. Wed., 8:15 p.m. CT, ACCN.",'7-3','red','2026-12-02T20:15:00-06:00',
+  {sources:[WBBN,WBBM,WBBC,WBBS,["Georgia Athletics 2026-27 women's basketball schedule",'https://georgiadogs.com/sports/womens-basketball/schedule'],['Georgia Athletics: Oregon 74, Georgia 69 (OT) (Nov. 28)','https://georgiadogs.com/news/2026/11/28/womens-basketball-georgia-falls-short-in-overtime-to-oregon-74-69']],
+   dek:'Wed., Dec. 2 · 8:15 p.m. CT · David B. Miller Court at Moody Coliseum, Dallas · ACCN · Radio: SMU App, The Varsity Network, SiriusXM · SEC/ACC Challenge, wear white.',related:['preview-wbb-syracuse','preview-wbb-virginia','preview-wbb-memphis'],body:[
+   "Wednesday is SMU's SEC/ACC Challenge game, three days after its ACC opener against Virginia. Going into Sunday, SMU was 7-2 and 6-0 at Moody, where its notes had it allowing 54.8 points a game and forcing 22.7 turnovers. In Frisco, SMU beat Saint Mary's 67-49 behind a 27-0 run and lost 78-69 to unbeaten Memphis.",
+   "Theresa Hagans Jr. scored 27 against Memphis, her fifth 20-point game this season, and went 8 of 8 from the line; SMU's notes have her 31 of 32 on free throws. Grace Ezebilo leads the nation with 103 rebounds, Adja Kane leads the ACC with 23 blocks and Shania James is shooting 50.0% from three.",
+   "Georgia is 7-3. The Lady Bulldogs won their first five, including 75-55 at Ohio, lost 54-45 at Georgia Tech, beat Louisiana Tech 63-58, then went 1-2 at the Cancun Challenge in Mexico: a 61-52 loss to Colorado, an 83-49 win over Maryland Eastern Shore and a 74-69 overtime loss to Oregon on Saturday, when Jailyn Banks scored a career-high 27."]}),
+ P('mens-basketball','preview-mbb-depaul',"Men's Basketball · Preview","Men's basketball at DePaul: a Saturday game in Chicago",
+  "DePaul is 6-1, with wins at Northwestern and over Purdue, and lost 71-64 to Pitt. Sat., 4:30 p.m. CT, Wintrust Arena, TNT.",'6-1','blue','2026-12-05T16:30:00-06:00',
+  {sources:[MBBL,MBBU,MBBS,["DePaul Athletics 2026-27 men's basketball schedule",'https://depaulbluedemons.com/sports/mens-basketball/schedule']],
+   dek:'Sat., Dec. 5 · 4:30 p.m. CT · Wintrust Arena, Chicago · TNT · Radio: SMU App, The Varsity Network, SiriusXM.',related:['preview-mbb-stephen-f-austin','preview-mbb-lsu','preview-mbb-utah-state'],body:[
+   "SMU visits Chicago four days after hosting Stephen F. Austin. It is the Mustangs' first true road game of the season; their only games away from Moody so far were the two at the Acrisure Series in Palm Desert, Calif.",
+   "SMU took No. 20 LSU to overtime on Thanksgiving night before losing 95-86. Oziyah Sellers scored 25 and Rowan Brumbaugh had 18 points and a career-high 12 assists. Earlier in the season the Mustangs beat South Alabama 101-55 and made a program-record 20 threes.",
+   "DePaul is 6-1. The Blue Demons beat West Georgia 75-58, USF 82-80, Alabama A&M 84-47 and Maryland Eastern Shore 83-39 at Wintrust Arena and won 67-47 at Northwestern. At the Fort Myers Tip-Off in Florida they beat Purdue 65-56, then lost 71-64 to Pitt on Thanksgiving. DePaul hosts North Alabama on Tuesday before SMU comes to town."]}),
+ P('womens-basketball','preview-wbb-syracuse',"Women's Basketball · Preview","Women's basketball at Syracuse: SMU's first ACC road game",
+  "Syracuse is 7-1 and swept the Discover Puerto Rico Shootout. It beat SMU 78-69 last season. Sun., 1 p.m. CT, ACCNX.",'7-1','red','2026-12-06T13:00:00-06:00',
+  {sources:[WBBN,WBBM,WBBS,["SMU Athletics 2025-26 women's basketball schedule",S+'womens-basketball/schedule/2025-26'],["Syracuse Athletics 2026-27 women's basketball schedule",'https://cuse.com/sports/womens-basketball/schedule'],['Syracuse Athletics: Syracuse 70, Auburn 54 (Nov. 27)','https://cuse.com/news/2026/11/27/womens-basketball-orange-complete-clean-sweep-at-san-juan-shootout-with-70-54-win-over-auburn']],
+   dek:'Sun., Dec. 6 · 1 p.m. CT · JMA Wireless Dome, Syracuse, N.Y. · ACCNX · Radio: SMU App, The Varsity Network, SiriusXM.',related:['preview-wbb-georgia','preview-wbb-virginia','preview-wbb-memphis'],body:[
+   "Sunday is SMU's first ACC road game, after hosting Virginia and Georgia at Moody. Syracuse won the last meeting 78-69 at Moody on Dec. 7, 2025.",
+   "SMU's notes going into the Virginia game had the Mustangs allowing 57.4 points a game, forcing 21.8 turnovers a game and recording 10 or more steals in all but one game. Theresa Hagans Jr. was averaging 18.9 points and leading the ACC in free-throw percentage, and Grace Ezebilo was second in the ACC at 11.4 rebounds a game.",
+   "Syracuse is 7-1, 4-0 at home. The Orange beat Sacred Heart, Cornell, Siena and Canisius at the JMA Wireless Dome, lost 79-67 at Harvard, then swept the Discover Puerto Rico Shootout in San Juan over Southern 62-47, Wisconsin 75-62 and Auburn 70-54. Uche Izoje has scored 20 or more in seven straight games. Syracuse hosts Oklahoma in the SEC/ACC Challenge on Dec. 3."]})];
+ /* replace any earlier copy of these ids, then put the week's previews where the timely stories sit */
+ MP.LIB=MP.LIB.filter(function(c){return IDS.indexOf(c.id)<0});
+ var at=0;for(var i=0;i<MP.LIB.length;i++)if(MP.LIB[i].id==='vb-road-sweep'){at=i;break}
+ Array.prototype.splice.apply(MP.LIB,[at,0].concat(cards));
+ /* each sport page's All Access row leads with its preview(s), soonest first */
+ var A=MP.ACCESS=MP.ACCESS||{};cards.slice().reverse().forEach(function(c){var L=(A[c.sport]||[]).filter(function(x){return x!==c.id});A[c.sport]=[c.id].concat(L)});
+ /* drop related links that point at items the site doesn't have */
+ cards.forEach(function(c){var a=MP.ARTICLES[c.id];a.related=a.related.filter(function(r){return MP.LIB.some(function(x){return x.id===r})})});
+})();
+/* PREVIEWS-WEEK:END */
 /* Legal cleanup (Oct 26, 2026): the made-up practice report is unpublished (closed-practice framing). Item kept out of every list. */
 if(window.MP&&MP.LIB)MP.LIB=MP.LIB.filter(function(c){return c.id!=='thursday-notes'});
