@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T03:25:59Z",
+  "updated": "2026-11-29T04:32:02Z",
   "source": "Public YouTube RSS feeds, checked embeddable via YouTube oEmbed. Built by tools/fetch_youtube.py.",
   "rows": [
     {
@@ -96,6 +96,20 @@
       "url": "https://www.youtube.com/@SMUMustangs",
       "videos": [
         {
+          "id": "1HEn2TEnRqk",
+          "title": "SMU Football: Postgame Press Conference at Stanford 11-28-26",
+          "published": "2026-11-29T04:24:19+00:00",
+          "views": 1,
+          "dur": "10:10"
+        },
+        {
+          "id": "_ZewBfgJrPM",
+          "title": "SMU Men's Soccer Post Game Press Conference vs Wisconsin 11-28-2026",
+          "published": "2026-11-29T03:53:50+00:00",
+          "views": 9,
+          "dur": "20:06"
+        },
+        {
           "id": "kwEsN7-xQG8",
           "title": "SMU Volleyball Post-Match Press Conference vs. Georgia Tech 11-25-26",
           "published": "2026-11-25T22:43:20+00:00",
@@ -120,14 +134,14 @@
           "id": "lBZ-Nf4wEZo",
           "title": "SMU Men's Soccer Game Highlights vs Bryant 11-22-2026",
           "published": "2026-11-23T18:18:36+00:00",
-          "views": 205,
+          "views": 208,
           "dur": "4:57"
         },
         {
           "id": "QtN2OvjTgzA",
           "title": "SMU Men's Soccer Post Game Press Conference vs Bryant 11-22-2026",
           "published": "2026-11-23T04:24:04+00:00",
-          "views": 164,
+          "views": 166,
           "dur": "21:46"
         },
         {
@@ -148,7 +162,7 @@
           "id": "WTZOIccWfUI",
           "title": "SMU Football: Postgame Press Conference at Notre Dame 11-21-26",
           "published": "2026-11-22T04:41:45+00:00",
-          "views": 2478,
+          "views": 2494,
           "dur": "13:40"
         },
         {
@@ -164,20 +178,6 @@
           "published": "2026-11-21T04:05:13+00:00",
           "views": 144,
           "dur": "10:50"
-        },
-        {
-          "id": "TBKjA2qtUF8",
-          "title": "SMU Sets Record for Most Three-Pointers in a Game 🔥 | Highlights vs. South Alabama",
-          "published": "2026-11-21T03:00:49+00:00",
-          "views": 159,
-          "dur": "7:59"
-        },
-        {
-          "id": "BRL2X2RiSCw",
-          "title": "SMU Volleyball Match Highlights vs. Virginia Tech 11-20-26",
-          "published": "2026-11-21T01:01:43+00:00",
-          "views": 139,
-          "dur": "5:07"
         }
       ]
     },
@@ -190,7 +190,7 @@
           "id": "9BzaQQ7QHIE",
           "title": "The Virginia Tech Mini-Movie | SMU Football",
           "published": "2026-11-10T00:45:09+00:00",
-          "views": 2491,
+          "views": 2493,
           "dur": "10:24"
         },
         {
@@ -267,7 +267,7 @@
           "id": "2p2wYUVLATc",
           "title": "Every 2025 Mini-Movie | SMU Football",
           "published": "2026-02-04T01:12:00+00:00",
-          "views": 3220,
+          "views": 3224,
           "dur": "1:21:59"
         }
       ]
@@ -281,7 +281,7 @@
           "id": "hL67uUSLRE0",
           "title": "SMU's Notre Dame Fallout, Stanford Preview & Basketball's Biggest Test | The 214",
           "published": "2026-11-27T17:00:09+00:00",
-          "views": 49,
+          "views": 53,
           "dur": "22:07"
         },
         {
@@ -366,42 +366,42 @@
           "id": "54Lolfq0ctY",
           "title": "Kevin Jennings, Ahmaad Moses talk SMU loss to Stanford",
           "published": "2026-11-29T00:36:38+00:00",
-          "views": 127,
+          "views": 148,
           "dur": "2:38"
         },
         {
           "id": "V1jPjFwrMEA",
           "title": "Rhett Lashlee addresses SMU's blown lead to Stanford, 3rd straight loss to end 2026 season",
           "published": "2026-11-29T00:21:40+00:00",
-          "views": 506,
+          "views": 542,
           "dur": "6:18"
         },
         {
           "id": "3tA8vL2vh0Q",
           "title": "Latest SMU recruiting buzz | Previewing upcoming transfer portal window",
           "published": "2026-11-28T19:00:30+00:00",
-          "views": 229,
+          "views": 240,
           "dur": "18:48"
         },
         {
           "id": "fuYOuvev1YI",
           "title": "SMU looking to snap two-game skid | Why Stanford is a tricky matchup for SMU",
           "published": "2026-11-28T13:30:28+00:00",
-          "views": 118,
+          "views": 140,
           "dur": "16:25"
         },
         {
           "id": "AHTwqELJ9iY",
           "title": "SMU - Stanford predictions | Mustangs keys to victory",
           "published": "2026-11-28T11:59:46+00:00",
-          "views": 134,
+          "views": 162,
           "dur": "13:22"
         },
         {
           "id": "AiuLLrpGQ_c",
           "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
           "published": "2026-11-27T19:40:19+00:00",
-          "views": 270,
+          "views": 327,
           "dur": "46:38"
         },
         {
@@ -416,14 +416,14 @@
           "id": "KJ8Z2uC9Z18",
           "title": "SMU at Stanford game preview, predictions for Week 13 | Must-win for Rhett Lashlee?",
           "published": "2026-11-26T06:00:27+00:00",
-          "views": 539,
+          "views": 546,
           "dur": "1:13:30"
         },
         {
           "id": "3ByQY1P8exU",
           "title": "Walking 'Strong with Bill Armstrong: SMU's loss to Notre Dame, 'Walking Sonny Dykes' out the door",
           "published": "2026-11-25T22:53:15+00:00",
-          "views": 1460,
+          "views": 1469,
           "dur": "30:11"
         },
         {
@@ -507,7 +507,7 @@
           "id": "5rubqiFcsB0",
           "title": "PROBLEM: Is It Time to QUESTION Rhett Lashlee's Coordinator Hires? The Numbers Say IT MIGHT",
           "published": "2026-11-17T14:00:06+00:00",
-          "views": 566,
+          "views": 567,
           "dur": "30:36"
         },
         {
@@ -549,7 +549,7 @@
           "id": "ipOxjUIFF8E",
           "title": "SMU Football: Stanford Postgame Reaction",
           "published": "2026-11-29T01:20:37+00:00",
-          "views": 20,
+          "views": 28,
           "dur": "22:44"
         },
         {
@@ -950,6 +950,14 @@
   ],
   "new": [
     {
+      "key": "smu-mustangs",
+      "id": "1HEn2TEnRqk"
+    },
+    {
+      "key": "smu-mustangs",
+      "id": "_ZewBfgJrPM"
+    },
+    {
       "key": "mustang-mood",
       "id": "ipOxjUIFF8E"
     },
@@ -988,14 +996,6 @@
     {
       "key": "on-the-pony-express",
       "id": "fuYOuvev1YI"
-    },
-    {
-      "key": "locked-on-smu",
-      "id": "180HC2Zh7dk"
-    },
-    {
-      "key": "mustang-studios",
-      "id": "hL67uUSLRE0"
     }
   ]
 }

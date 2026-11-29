@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T02:31:38Z",
+  "generated": "2026-11-29T04:32:02Z",
   "shows": [
     {
       "key": "on-the-pony-express",
@@ -8,6 +8,13 @@
       "spotify": "https://open.spotify.com/show/4PTqW4LsmnoN7rOn2QAgU3",
       "art": "assets/img/pods/on-the-pony-express.webp",
       "episodes": [
+        {
+          "id": "cad236a59a",
+          "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
+          "published": "2026-11-29T03:59:53Z",
+          "dur": "47 min",
+          "audio": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/7bb037fe-f0f6-42f9-a1cd-13ce78b172c8/episodes/380541a5-c4d3-4c6b-bba2-cdd3286c3861/audio/128/default.mp3?aid=rss_feed&awCollectionId=7bb037fe-f0f6-42f9-a1cd-13ce78b172c8&awEpisodeId=380541a5-c4d3-4c6b-bba2-cdd3286c3861&feed=eSeVNxtA"
+        },
         {
           "id": "dd2bfa5c4a",
           "title": "SMU at Stanford game preview, predictions for Week 13 | Must-win for Rhett Lashlee?",
@@ -95,14 +102,6 @@
           "dur": "57 min",
           "audio": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/7bb037fe-f0f6-42f9-a1cd-13ce78b172c8/episodes/1f8eac1e-3c56-4631-bc60-3931f97bc982/audio/128/default.mp3?aid=rss_feed&awCollectionId=7bb037fe-f0f6-42f9-a1cd-13ce78b172c8&awEpisodeId=1f8eac1e-3c56-4631-bc60-3931f97bc982&feed=eSeVNxtA",
           "apple": "https://podcasts.apple.com/us/podcast/smu-wake-forest-takeaways-where-rhett-lashlee-mustangs/id1604025463?i=1000802537327"
-        },
-        {
-          "id": "dd95ae2fe4",
-          "title": "SMU vs. Wake Forest Game Recap, Breakdown | QB Chronicles Podcast",
-          "published": "2026-11-16T14:46:04Z",
-          "dur": "24 min",
-          "audio": "https://pscrb.fm/rss/p/mgln.ai/e/256/injector.simplecastaudio.com/7bb037fe-f0f6-42f9-a1cd-13ce78b172c8/episodes/55ee4abb-a02b-43d3-9645-5b474bbf77cd/audio/128/default.mp3?aid=rss_feed&awCollectionId=7bb037fe-f0f6-42f9-a1cd-13ce78b172c8&awEpisodeId=55ee4abb-a02b-43d3-9645-5b474bbf77cd&feed=eSeVNxtA",
-          "apple": "https://podcasts.apple.com/us/podcast/smu-vs-wake-forest-game-recap-breakdown-qb-chronicles/id1604025463?i=1000802287579"
         }
       ]
     },
@@ -739,6 +738,10 @@
   ],
   "new": [
     {
+      "key": "on-the-pony-express",
+      "id": "cad236a59a"
+    },
+    {
       "key": "mustang-mood",
       "id": "1c5e25c62b"
     },
@@ -781,10 +784,6 @@
     {
       "key": "locked-on-smu",
       "id": "5ab3f5e0d5"
-    },
-    {
-      "key": "mustang-mood",
-      "id": "7f68d6c57f"
     }
   ]
 }
