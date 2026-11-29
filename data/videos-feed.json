@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:19:56Z",
+  "updated": "2026-11-29T19:34:00Z",
   "source": "Public YouTube RSS feeds, checked embeddable via YouTube oEmbed. Built by tools/fetch_youtube.py.",
   "rows": [
     {
@@ -96,17 +96,24 @@
       "url": "https://www.youtube.com/@SMUMustangs",
       "videos": [
         {
+          "id": "PzX459oiJv0",
+          "title": "SMU Men's Soccer Game Highlights vs Wisconsin 11-28-2026",
+          "published": "2026-11-29T15:56:45+00:00",
+          "views": 14,
+          "dur": "3:40"
+        },
+        {
           "id": "1HEn2TEnRqk",
           "title": "SMU Football: Postgame Press Conference at Stanford 11-28-26",
           "published": "2026-11-29T04:24:19+00:00",
-          "views": 135,
+          "views": 203,
           "dur": "10:10"
         },
         {
           "id": "_ZewBfgJrPM",
           "title": "SMU Men's Soccer Post Game Press Conference vs Wisconsin 11-28-2026",
           "published": "2026-11-29T03:53:50+00:00",
-          "views": 43,
+          "views": 70,
           "dur": "20:06"
         },
         {
@@ -127,7 +134,7 @@
           "id": "SOlov2iwjWQ",
           "title": "SMU Football: Media Availability - Rhett Lashlee and Kevin Jennings 11-24-26",
           "published": "2026-11-24T19:57:15+00:00",
-          "views": 302,
+          "views": 303,
           "dur": "10:22"
         },
         {
@@ -162,22 +169,15 @@
           "id": "WTZOIccWfUI",
           "title": "SMU Football: Postgame Press Conference at Notre Dame 11-21-26",
           "published": "2026-11-22T04:41:45+00:00",
-          "views": 2535,
+          "views": 2536,
           "dur": "13:40"
         },
         {
           "id": "cQfFCWYm65g",
           "title": "SMU Women's Basketball: Post Game Press Conference vs GCU 11-21-26",
           "published": "2026-11-22T02:02:55+00:00",
-          "views": 154,
+          "views": 155,
           "dur": "11:22"
-        },
-        {
-          "id": "c5pKrYnvcwQ",
-          "title": "SMU Men's Basketball: Post Game Press Conference vs South Alabama 11-20-26",
-          "published": "2026-11-21T04:05:13+00:00",
-          "views": 145,
-          "dur": "10:50"
         }
       ]
     },
@@ -204,7 +204,7 @@
           "id": "n6hrPe-QoLs",
           "title": "The Virginia Mini-Movie | SMU Football",
           "published": "2026-10-19T23:45:06+00:00",
-          "views": 2859,
+          "views": 2860,
           "dur": "14:09"
         },
         {
@@ -239,7 +239,7 @@
           "id": "8GSDjGx6S88",
           "title": "UNTOLD: Aakil Washington & Jarvis Lee Jr - Episode 4 | SMU Football",
           "published": "2026-08-25T00:19:30+00:00",
-          "views": 1638,
+          "views": 1639,
           "dur": "28:28"
         },
         {
@@ -281,21 +281,21 @@
           "id": "hL67uUSLRE0",
           "title": "SMU's Notre Dame Fallout, Stanford Preview & Basketball's Biggest Test | The 214",
           "published": "2026-11-27T17:00:09+00:00",
-          "views": 61,
+          "views": 64,
           "dur": "22:07"
         },
         {
           "id": "YvdVvQBrDEg",
           "title": "Oziyah Sellers on Chasing Steph Curry, His Sweet 16 Run & Choosing SMU | The Five",
           "published": "2026-11-25T22:00:06+00:00",
-          "views": 76,
+          "views": 79,
           "dur": "17:19"
         },
         {
           "id": "CfpqHRxrv2U",
           "title": "NBA Dreams, Transfer Portal Journeys & SMU's March Madness Goals | The Five",
           "published": "2026-11-25T00:00:10+00:00",
-          "views": 133,
+          "views": 139,
           "dur": "32:35"
         },
         {
@@ -363,52 +363,59 @@
       "url": "https://www.youtube.com/@smumustangson3",
       "videos": [
         {
+          "id": "vvvV2g2BxXM",
+          "title": "The Mustang Mood: Stanford Postgame Reaction",
+          "published": "2026-11-29T15:30:13+00:00",
+          "views": 112,
+          "dur": "22:44"
+        },
+        {
+          "id": "AiuLLrpGQ_c",
+          "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
+          "published": "2026-11-27T19:40:19+00:00",
+          "views": 1023,
+          "dur": "46:38"
+        },
+        {
           "id": "54Lolfq0ctY",
           "title": "Kevin Jennings, Ahmaad Moses talk SMU loss to Stanford",
           "published": "2026-11-29T00:36:38+00:00",
-          "views": 290,
+          "views": 314,
           "dur": "2:38"
         },
         {
           "id": "V1jPjFwrMEA",
           "title": "Rhett Lashlee addresses SMU's blown lead to Stanford, 3rd straight loss to end 2026 season",
           "published": "2026-11-29T00:21:40+00:00",
-          "views": 890,
+          "views": 1116,
           "dur": "6:18"
         },
         {
           "id": "3tA8vL2vh0Q",
           "title": "Latest SMU recruiting buzz | Previewing upcoming transfer portal window",
           "published": "2026-11-28T19:00:30+00:00",
-          "views": 346,
+          "views": 395,
           "dur": "18:48"
         },
         {
           "id": "fuYOuvev1YI",
           "title": "SMU looking to snap two-game skid | Why Stanford is a tricky matchup for SMU",
           "published": "2026-11-28T13:30:28+00:00",
-          "views": 169,
+          "views": 172,
           "dur": "16:25"
         },
         {
           "id": "AHTwqELJ9iY",
           "title": "SMU - Stanford predictions | Mustangs keys to victory",
           "published": "2026-11-28T11:59:46+00:00",
-          "views": 178,
+          "views": 182,
           "dur": "13:22"
-        },
-        {
-          "id": "AiuLLrpGQ_c",
-          "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
-          "published": "2026-11-27T19:40:19+00:00",
-          "views": 803,
-          "dur": "46:38"
         },
         {
           "id": "356IWK15bTY",
           "title": "Breaking down new SMU OL commit Jack Schein | SMU Football Recruiting News",
           "published": "2026-11-27T19:35:34+00:00",
-          "views": 161,
+          "views": 165,
           "dur": "6:07",
           "nomax": true
         },
@@ -423,7 +430,7 @@
           "id": "3ByQY1P8exU",
           "title": "Walking 'Strong with Bill Armstrong: SMU's loss to Notre Dame, 'Walking Sonny Dykes' out the door",
           "published": "2026-11-25T22:53:15+00:00",
-          "views": 1488,
+          "views": 1493,
           "dur": "30:11"
         },
         {
@@ -437,15 +444,8 @@
           "id": "-Eoyo_JFAZo",
           "title": "Kevin Jennings talks SMU loss at Notre Dame, preparing for Stanford game after injury",
           "published": "2026-11-24T22:49:31+00:00",
-          "views": 176,
-          "dur": "2:21"
-        },
-        {
-          "id": "U5iNJy5dEGI",
-          "title": "Final thoughts from SMU loss at Notre Dame | Offensive questions for SMU | Grading the Mustangs",
-          "published": "2026-11-24T09:00:32+00:00",
-          "views": 685,
-          "dur": "1:07:10"
+          "dur": "2:21",
+          "views": 176
         }
       ]
     },
@@ -455,45 +455,52 @@
       "url": "https://www.youtube.com/@LockedOnSMU",
       "videos": [
         {
+          "id": "6C8sBVrhfXE",
+          "title": "COLLAPSE: SMU Mustangs BLOW Late Lead to Stanford, Finish DISAPPOINTING Season at 7-5",
+          "published": "2026-11-29T19:30:10+00:00",
+          "views": 3,
+          "dur": "20:31"
+        },
+        {
           "id": "180HC2Zh7dk",
           "title": "SMU Must CONTAIN Stanford's Number One Option Micah Ford | Can they Start Fast?",
           "published": "2026-11-27T19:00:10+00:00",
-          "views": 186,
+          "views": 210,
           "dur": "29:13"
         },
         {
           "id": "TJycGZlHScU",
           "title": "FINISH: Notre Dame LOSS Leaves SMU FACING TOUGH TRUTHS—Can Mustangs Finish STRONG?",
           "published": "2026-11-25T15:00:06+00:00",
-          "views": 361,
+          "views": 364,
           "dur": "34:47"
         },
         {
           "id": "zC9COACVreU",
           "title": "CHANGE: Should SMU BENCH Kevin Jennings for Ty Hawkins In Final Two Games?",
           "published": "2026-11-24T14:00:07+00:00",
-          "views": 377,
+          "views": 378,
           "dur": "27:57"
         },
         {
           "id": "fTdP8r_otSw",
           "title": "EXECUTION: Kevin Jennings's, SMU's SQUANDERED Red Zone Chances Against Notre Dame DOOM The Mustangs",
           "published": "2026-11-23T14:00:08+00:00",
-          "views": 466,
+          "views": 467,
           "dur": "29:41"
         },
         {
           "id": "43fJ6JFP9k4",
           "title": "Will Kevin Jennings DELIVER for SMU Against Heavily Favored Notre Dame and Can Team Help Him?",
           "published": "2026-11-20T17:00:07+00:00",
-          "views": 472,
+          "views": 473,
           "dur": "31:19"
         },
         {
           "id": "J0MR1p_TLx0",
           "title": "Is There a PATH for SMU to Upset Notre Dame? Experts Talk Matchups and PREDICTIONS For Mustangs",
           "published": "2026-11-19T17:00:07+00:00",
-          "views": 1411,
+          "views": 1413,
           "dur": "33:43"
         },
         {
@@ -514,8 +521,8 @@
           "id": "wg9ivJ7pwDI",
           "title": "SMU and Kevin Jennings Get DOMINATED By Wake Forest, Does Rhett Lashlee Have a Jake Dickert Problem?",
           "published": "2026-11-16T14:00:10+00:00",
-          "views": 1436,
-          "dur": "31:52"
+          "dur": "31:52",
+          "views": 1436
         },
         {
           "id": "IcmAbeKH2nU",
@@ -530,13 +537,6 @@
           "published": "2026-11-13T16:00:06+00:00",
           "dur": "28:49",
           "views": 370
-        },
-        {
-          "id": "BTTQ5YO3gMA",
-          "title": "ACC SQUAD - The ACC Championship has been ELIMINATED | What this means for SMU",
-          "published": "2026-11-12T22:00:08+00:00",
-          "dur": "34:02",
-          "views": 184
         }
       ]
     },
@@ -549,14 +549,14 @@
           "id": "ipOxjUIFF8E",
           "title": "SMU Football: Stanford Postgame Reaction",
           "published": "2026-11-29T01:20:37+00:00",
-          "views": 127,
+          "views": 295,
           "dur": "22:44"
         },
         {
           "id": "vLSb9xOCOLk",
           "title": "SMU Football: Notre Dame Recap & The Road Ahead",
           "published": "2026-11-23T12:00:09+00:00",
-          "views": 70,
+          "views": 71,
           "dur": "37:58"
         },
         {
@@ -950,6 +950,18 @@
   ],
   "new": [
     {
+      "key": "locked-on-smu",
+      "id": "6C8sBVrhfXE"
+    },
+    {
+      "key": "smu-mustangs",
+      "id": "PzX459oiJv0"
+    },
+    {
+      "key": "on-the-pony-express",
+      "id": "vvvV2g2BxXM"
+    },
+    {
       "key": "smu-mustangs",
       "id": "1HEn2TEnRqk"
     },
@@ -984,18 +996,6 @@
     {
       "key": "acc-digital-network",
       "id": "90E7_5MOc4A"
-    },
-    {
-      "key": "on-the-pony-express",
-      "id": "V1jPjFwrMEA"
-    },
-    {
-      "key": "on-the-pony-express",
-      "id": "3tA8vL2vh0Q"
-    },
-    {
-      "key": "on-the-pony-express",
-      "id": "fuYOuvev1YI"
     }
   ]
 }
