@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:30:50Z",
+  "updated": "2026-11-29T01:33:05Z",
   "source": "Public YouTube RSS feeds, checked embeddable via YouTube oEmbed. Built by tools/fetch_youtube.py.",
   "rows": [
     {
@@ -120,7 +120,7 @@
           "id": "lBZ-Nf4wEZo",
           "title": "SMU Men's Soccer Game Highlights vs Bryant 11-22-2026",
           "published": "2026-11-23T18:18:36+00:00",
-          "views": 204,
+          "views": 205,
           "dur": "4:57"
         },
         {
@@ -148,7 +148,7 @@
           "id": "WTZOIccWfUI",
           "title": "SMU Football: Postgame Press Conference at Notre Dame 11-21-26",
           "published": "2026-11-22T04:41:45+00:00",
-          "views": 2462,
+          "views": 2464,
           "dur": "13:40"
         },
         {
@@ -267,7 +267,7 @@
           "id": "2p2wYUVLATc",
           "title": "Every 2025 Mini-Movie | SMU Football",
           "published": "2026-02-04T01:12:00+00:00",
-          "views": 3219,
+          "views": 3220,
           "dur": "1:21:59"
         }
       ]
@@ -281,7 +281,7 @@
           "id": "hL67uUSLRE0",
           "title": "SMU's Notre Dame Fallout, Stanford Preview & Basketball's Biggest Test | The 214",
           "published": "2026-11-27T17:00:09+00:00",
-          "views": 47,
+          "views": 49,
           "dur": "22:07"
         },
         {
@@ -295,15 +295,15 @@
           "id": "CfpqHRxrv2U",
           "title": "NBA Dreams, Transfer Portal Journeys & SMU's March Madness Goals | The Five",
           "published": "2026-11-25T00:00:10+00:00",
-          "views": 131,
+          "views": 132,
           "dur": "32:35"
         },
         {
           "id": "rQnS_4Gpv98",
           "title": "SMU's Wake Forest Fallout, Notre Dame Showdown & Volleyball's Historic Rise | The 214",
           "published": "2026-11-19T00:00:06+00:00",
-          "views": 155,
-          "dur": "20:56"
+          "dur": "20:56",
+          "views": 155
         },
         {
           "id": "FBhZkBqWbu4",
@@ -363,31 +363,45 @@
       "url": "https://www.youtube.com/@smumustangson3",
       "videos": [
         {
+          "id": "54Lolfq0ctY",
+          "title": "Kevin Jennings, Ahmaad Moses talk SMU loss to Stanford",
+          "published": "2026-11-29T00:36:38+00:00",
+          "views": 44,
+          "dur": "2:38"
+        },
+        {
           "id": "V1jPjFwrMEA",
           "title": "Rhett Lashlee addresses SMU's blown lead to Stanford, 3rd straight loss to end 2026 season",
           "published": "2026-11-29T00:21:40+00:00",
-          "views": 103
+          "views": 272,
+          "dur": "6:18"
         },
         {
           "id": "3tA8vL2vh0Q",
           "title": "Latest SMU recruiting buzz | Previewing upcoming transfer portal window",
           "published": "2026-11-28T19:00:30+00:00",
-          "views": 87,
+          "views": 171,
           "dur": "18:48"
         },
         {
           "id": "fuYOuvev1YI",
           "title": "SMU looking to snap two-game skid | Why Stanford is a tricky matchup for SMU",
           "published": "2026-11-28T13:30:28+00:00",
-          "views": 108,
+          "views": 117,
           "dur": "16:25"
         },
         {
           "id": "AHTwqELJ9iY",
           "title": "SMU - Stanford predictions | Mustangs keys to victory",
           "published": "2026-11-28T11:59:46+00:00",
-          "views": 114,
+          "views": 134,
           "dur": "13:22"
+        },
+        {
+          "id": "AiuLLrpGQ_c",
+          "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
+          "published": "2026-11-27T19:40:19+00:00",
+          "views": 71
         },
         {
           "id": "356IWK15bTY",
@@ -408,7 +422,7 @@
           "id": "3ByQY1P8exU",
           "title": "Walking 'Strong with Bill Armstrong: SMU's loss to Notre Dame, 'Walking Sonny Dykes' out the door",
           "published": "2026-11-25T22:53:15+00:00",
-          "views": 1441,
+          "views": 1460,
           "dur": "30:11"
         },
         {
@@ -431,20 +445,6 @@
           "published": "2026-11-24T09:00:32+00:00",
           "views": 682,
           "dur": "1:07:10"
-        },
-        {
-          "id": "TUpHTDiRm2s",
-          "title": "Sam Erger talks SMU Volleyball ahead of postseason, transfer portal opening",
-          "published": "2026-11-24T04:00:30+00:00",
-          "views": 127,
-          "dur": "14:24"
-        },
-        {
-          "id": "tiPMAQpRaI4",
-          "title": "SMU Football Recruiting, Transfer Portal Update | Sam Erger talks SMU Volleyball, Postseason Goals",
-          "published": "2026-11-24T01:29:03+00:00",
-          "dur": "45:18",
-          "views": 825
         }
       ]
     },
@@ -457,7 +457,7 @@
           "id": "180HC2Zh7dk",
           "title": "SMU Must CONTAIN Stanford's Number One Option Micah Ford | Can they Start Fast?",
           "published": "2026-11-27T19:00:10+00:00",
-          "views": 156,
+          "views": 163,
           "dur": "29:13"
         },
         {
@@ -545,10 +545,17 @@
       "url": "https://www.youtube.com/@TheMustangMood",
       "videos": [
         {
+          "id": "ipOxjUIFF8E",
+          "title": "SMU Football: Stanford Postgame Reaction",
+          "published": "2026-11-29T01:20:37+00:00",
+          "views": 1,
+          "dur": "22:44"
+        },
+        {
           "id": "vLSb9xOCOLk",
           "title": "SMU Football: Notre Dame Recap & The Road Ahead",
           "published": "2026-11-23T12:00:09+00:00",
-          "views": 67,
+          "views": 69,
           "dur": "37:58"
         },
         {
@@ -620,13 +627,6 @@
           "published": "2026-10-25T11:00:08+00:00",
           "views": 177,
           "dur": "23:01"
-        },
-        {
-          "id": "N8M6evlJR-U",
-          "title": "SMU vs. Cal Preview: Can the Mustangs Finally Pull Away?",
-          "published": "2026-10-23T11:00:18+00:00",
-          "views": 53,
-          "dur": "23:19"
         }
       ]
     },
@@ -765,6 +765,27 @@
       "broad": true,
       "videos": [
         {
+          "id": "hLbgJNQRMbY",
+          "title": "Stanford QB Davis Warren Highlights vs. SMU",
+          "published": "2026-11-29T00:57:22+00:00",
+          "views": 15,
+          "dur": "2:36"
+        },
+        {
+          "id": "bOLtsxa6MM0",
+          "title": "SMU QB Kevin Jennings Highlights vs. Stanford",
+          "published": "2026-11-29T00:55:16+00:00",
+          "views": 8,
+          "dur": "2:31"
+        },
+        {
+          "id": "C2slPmRwGyU",
+          "title": "SMU vs. Stanford Condensed Game | 2026 ACC Football",
+          "published": "2026-11-29T00:45:01+00:00",
+          "views": 52,
+          "dur": "24:59"
+        },
+        {
           "id": "90E7_5MOc4A",
           "title": "SMU vs. Stanford Game Highlights | 2026 ACC Football",
           "published": "2026-11-29T00:26:24+00:00",
@@ -825,27 +846,6 @@
           "published": "2026-11-21T03:53:51+00:00",
           "dur": "11:46",
           "views": 28
-        },
-        {
-          "id": "9Hyd1jpZOT0",
-          "title": "South Alabama vs. SMU Condensed Game | 2026-27 ACC Men's Basketball",
-          "published": "2026-11-21T03:04:46+00:00",
-          "dur": "14:40",
-          "views": 20
-        },
-        {
-          "id": "3GO2hpTdm0I",
-          "title": "South Alabama vs. SMU Game Highlights | 2026-27 ACC Men's Basketball",
-          "published": "2026-11-21T03:04:32+00:00",
-          "dur": "7:01",
-          "views": 36
-        },
-        {
-          "id": "cEe14KpuOW8",
-          "title": "Oral Roberts vs. SMU Full Game Replay | 2026-27 ACC Men's Basketball",
-          "published": "2026-11-20T17:00:20+00:00",
-          "dur": "1:09:44",
-          "views": 32
         }
       ]
     },
@@ -949,6 +949,30 @@
   ],
   "new": [
     {
+      "key": "mustang-mood",
+      "id": "ipOxjUIFF8E"
+    },
+    {
+      "key": "acc-digital-network",
+      "id": "hLbgJNQRMbY"
+    },
+    {
+      "key": "acc-digital-network",
+      "id": "bOLtsxa6MM0"
+    },
+    {
+      "key": "acc-digital-network",
+      "id": "C2slPmRwGyU"
+    },
+    {
+      "key": "on-the-pony-express",
+      "id": "54Lolfq0ctY"
+    },
+    {
+      "key": "on-the-pony-express",
+      "id": "AiuLLrpGQ_c"
+    },
+    {
       "key": "acc-digital-network",
       "id": "90E7_5MOc4A"
     },
@@ -971,30 +995,6 @@
     {
       "key": "mustang-studios",
       "id": "hL67uUSLRE0"
-    },
-    {
-      "key": "acc-digital-network",
-      "id": "4chvqnbsFzA"
-    },
-    {
-      "key": "acc-digital-network",
-      "id": "IG7YjNlRKKI"
-    },
-    {
-      "key": "smu-mustangs",
-      "id": "kwEsN7-xQG8"
-    },
-    {
-      "key": "mustang-studios",
-      "id": "YvdVvQBrDEg"
-    },
-    {
-      "key": "smu-mustangs",
-      "id": "mL1CvySpnys"
-    },
-    {
-      "key": "locked-on-smu",
-      "id": "TJycGZlHScU"
     }
   ]
 }

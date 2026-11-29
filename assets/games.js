@@ -45,9 +45,10 @@ window.MP=window.MP||{};MP.GAMES={
 "radio": "KTCK 96.7 FM/1310 AM & SiriusXM",
 "res": "L 34-35",
 "links": {
+"box": "https://smumustangs.com/sports/football/stats/2026/stanford/boxscore/14457",
 "recap": "https://smumustangs.com/news/2026/11/28/football-mustangs-fall-at-stanford-35-34",
-"program": "https://digitalprograms.learfield.com/smuni/football/23118/",
-"gamecenter": "https://smumustangs.com/game-center/14457"
+"gamecenter": "https://smumustangs.com/game-center/14457",
+"program": "https://digitalprograms.learfield.com/smuni/football/23118/"
 }
 },
 {
