@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:31:38Z",
+  "updated": "2026-11-29T03:25:59Z",
   "source": "Public YouTube RSS feeds, checked embeddable via YouTube oEmbed. Built by tools/fetch_youtube.py.",
   "rows": [
     {
@@ -148,7 +148,7 @@
           "id": "WTZOIccWfUI",
           "title": "SMU Football: Postgame Press Conference at Notre Dame 11-21-26",
           "published": "2026-11-22T04:41:45+00:00",
-          "views": 2464,
+          "views": 2478,
           "dur": "13:40"
         },
         {
@@ -366,28 +366,28 @@
           "id": "54Lolfq0ctY",
           "title": "Kevin Jennings, Ahmaad Moses talk SMU loss to Stanford",
           "published": "2026-11-29T00:36:38+00:00",
-          "views": 84,
+          "views": 127,
           "dur": "2:38"
         },
         {
           "id": "V1jPjFwrMEA",
           "title": "Rhett Lashlee addresses SMU's blown lead to Stanford, 3rd straight loss to end 2026 season",
           "published": "2026-11-29T00:21:40+00:00",
-          "views": 397,
+          "views": 506,
           "dur": "6:18"
         },
         {
           "id": "3tA8vL2vh0Q",
           "title": "Latest SMU recruiting buzz | Previewing upcoming transfer portal window",
           "published": "2026-11-28T19:00:30+00:00",
-          "views": 205,
+          "views": 229,
           "dur": "18:48"
         },
         {
           "id": "fuYOuvev1YI",
           "title": "SMU looking to snap two-game skid | Why Stanford is a tricky matchup for SMU",
           "published": "2026-11-28T13:30:28+00:00",
-          "views": 117,
+          "views": 118,
           "dur": "16:25"
         },
         {
@@ -401,7 +401,7 @@
           "id": "AiuLLrpGQ_c",
           "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
           "published": "2026-11-27T19:40:19+00:00",
-          "views": 170,
+          "views": 270,
           "dur": "46:38"
         },
         {
@@ -430,7 +430,7 @@
           "id": "jRKcvRaWpHw",
           "title": "Rhett Lashlee assesses SMU play at Notre Dame, previews Stanford and talks injury report",
           "published": "2026-11-25T00:00:10+00:00",
-          "views": 567,
+          "views": 570,
           "dur": "8:01"
         },
         {
@@ -465,7 +465,7 @@
           "id": "TJycGZlHScU",
           "title": "FINISH: Notre Dame LOSS Leaves SMU FACING TOUGH TRUTHS—Can Mustangs Finish STRONG?",
           "published": "2026-11-25T15:00:06+00:00",
-          "views": 344,
+          "views": 345,
           "dur": "34:47"
         },
         {
@@ -507,7 +507,7 @@
           "id": "5rubqiFcsB0",
           "title": "PROBLEM: Is It Time to QUESTION Rhett Lashlee's Coordinator Hires? The Numbers Say IT MIGHT",
           "published": "2026-11-17T14:00:06+00:00",
-          "views": 565,
+          "views": 566,
           "dur": "30:36"
         },
         {
@@ -549,14 +549,14 @@
           "id": "ipOxjUIFF8E",
           "title": "SMU Football: Stanford Postgame Reaction",
           "published": "2026-11-29T01:20:37+00:00",
-          "views": 14,
+          "views": 20,
           "dur": "22:44"
         },
         {
           "id": "vLSb9xOCOLk",
           "title": "SMU Football: Notre Dame Recap & The Road Ahead",
           "published": "2026-11-23T12:00:09+00:00",
-          "views": 69,
+          "views": 70,
           "dur": "37:58"
         },
         {
@@ -769,22 +769,22 @@
           "id": "hLbgJNQRMbY",
           "title": "Stanford QB Davis Warren Highlights vs. SMU",
           "published": "2026-11-29T00:57:22+00:00",
-          "views": 35,
-          "dur": "2:36"
+          "dur": "2:36",
+          "views": 35
         },
         {
           "id": "bOLtsxa6MM0",
           "title": "SMU QB Kevin Jennings Highlights vs. Stanford",
           "published": "2026-11-29T00:55:16+00:00",
-          "views": 20,
-          "dur": "2:31"
+          "dur": "2:31",
+          "views": 20
         },
         {
           "id": "C2slPmRwGyU",
           "title": "SMU vs. Stanford Condensed Game | 2026 ACC Football",
           "published": "2026-11-29T00:45:01+00:00",
-          "views": 52,
-          "dur": "24:59"
+          "dur": "24:59",
+          "views": 52
         },
         {
           "id": "90E7_5MOc4A",
