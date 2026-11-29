@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:33:05Z",
+  "updated": "2026-11-29T02:31:38Z",
   "source": "Public YouTube RSS feeds, checked embeddable via YouTube oEmbed. Built by tools/fetch_youtube.py.",
   "rows": [
     {
@@ -113,7 +113,7 @@
           "id": "SOlov2iwjWQ",
           "title": "SMU Football: Media Availability - Rhett Lashlee and Kevin Jennings 11-24-26",
           "published": "2026-11-24T19:57:15+00:00",
-          "views": 290,
+          "views": 291,
           "dur": "10:22"
         },
         {
@@ -141,7 +141,7 @@
           "id": "YYhRpeZl55Q",
           "title": "SMU Women's Basketball Game Highlights vs Grand Canyon 11-21-26",
           "published": "2026-11-22T18:14:48+00:00",
-          "views": 66,
+          "views": 67,
           "dur": "5:03"
         },
         {
@@ -246,7 +246,7 @@
           "id": "hm7glDX8m9Q",
           "title": "UNTOLD: Jordyn Adams - Episode 3 | SMU Football",
           "published": "2026-08-18T00:00:06+00:00",
-          "views": 3962,
+          "views": 3968,
           "dur": "34:46"
         },
         {
@@ -288,7 +288,7 @@
           "id": "YvdVvQBrDEg",
           "title": "Oziyah Sellers on Chasing Steph Curry, His Sweet 16 Run & Choosing SMU | The Five",
           "published": "2026-11-25T22:00:06+00:00",
-          "views": 68,
+          "views": 70,
           "dur": "17:19"
         },
         {
@@ -366,21 +366,21 @@
           "id": "54Lolfq0ctY",
           "title": "Kevin Jennings, Ahmaad Moses talk SMU loss to Stanford",
           "published": "2026-11-29T00:36:38+00:00",
-          "views": 44,
+          "views": 84,
           "dur": "2:38"
         },
         {
           "id": "V1jPjFwrMEA",
           "title": "Rhett Lashlee addresses SMU's blown lead to Stanford, 3rd straight loss to end 2026 season",
           "published": "2026-11-29T00:21:40+00:00",
-          "views": 272,
+          "views": 397,
           "dur": "6:18"
         },
         {
           "id": "3tA8vL2vh0Q",
           "title": "Latest SMU recruiting buzz | Previewing upcoming transfer portal window",
           "published": "2026-11-28T19:00:30+00:00",
-          "views": 171,
+          "views": 205,
           "dur": "18:48"
         },
         {
@@ -401,13 +401,14 @@
           "id": "AiuLLrpGQ_c",
           "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
           "published": "2026-11-27T19:40:19+00:00",
-          "views": 71
+          "views": 170,
+          "dur": "46:38"
         },
         {
           "id": "356IWK15bTY",
           "title": "Breaking down new SMU OL commit Jack Schein | SMU Football Recruiting News",
           "published": "2026-11-27T19:35:34+00:00",
-          "views": 149,
+          "views": 151,
           "dur": "6:07",
           "nomax": true
         },
@@ -429,7 +430,7 @@
           "id": "jRKcvRaWpHw",
           "title": "Rhett Lashlee assesses SMU play at Notre Dame, previews Stanford and talks injury report",
           "published": "2026-11-25T00:00:10+00:00",
-          "views": 566,
+          "views": 567,
           "dur": "8:01"
         },
         {
@@ -457,7 +458,7 @@
           "id": "180HC2Zh7dk",
           "title": "SMU Must CONTAIN Stanford's Number One Option Micah Ford | Can they Start Fast?",
           "published": "2026-11-27T19:00:10+00:00",
-          "views": 163,
+          "views": 169,
           "dur": "29:13"
         },
         {
@@ -471,7 +472,7 @@
           "id": "zC9COACVreU",
           "title": "CHANGE: Should SMU BENCH Kevin Jennings for Ty Hawkins In Final Two Games?",
           "published": "2026-11-24T14:00:07+00:00",
-          "views": 374,
+          "views": 376,
           "dur": "27:57"
         },
         {
@@ -548,7 +549,7 @@
           "id": "ipOxjUIFF8E",
           "title": "SMU Football: Stanford Postgame Reaction",
           "published": "2026-11-29T01:20:37+00:00",
-          "views": 1,
+          "views": 14,
           "dur": "22:44"
         },
         {
@@ -768,14 +769,14 @@
           "id": "hLbgJNQRMbY",
           "title": "Stanford QB Davis Warren Highlights vs. SMU",
           "published": "2026-11-29T00:57:22+00:00",
-          "views": 15,
+          "views": 35,
           "dur": "2:36"
         },
         {
           "id": "bOLtsxa6MM0",
           "title": "SMU QB Kevin Jennings Highlights vs. Stanford",
           "published": "2026-11-29T00:55:16+00:00",
-          "views": 8,
+          "views": 20,
           "dur": "2:31"
         },
         {

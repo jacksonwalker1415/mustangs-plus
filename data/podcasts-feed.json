@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T20:35:04Z",
+  "generated": "2026-11-29T02:31:38Z",
   "shows": [
     {
       "key": "on-the-pony-express",
@@ -219,6 +219,14 @@
       "art": "assets/img/pods/mustang-mood.webp",
       "episodes": [
         {
+          "id": "1c5e25c62b",
+          "title": "SMU Football: Stanford Postgame Reaction",
+          "published": "2026-11-29T01:26:15Z",
+          "dur": "23 min",
+          "audio": "https://anchor.fm/s/f30ae8a0/podcast/play/130288969/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F437875139-44100-2-4c68c98a2d0928.mp3",
+          "apple": "https://podcasts.apple.com/us/podcast/smu-football-stanford-postgame-reaction/id1734256145?i=1000804617427"
+        },
+        {
           "id": "7f68d6c57f",
           "title": "SMU Football: Notre Dame Recap & The Road Ahead",
           "published": "2026-11-23T12:00:00Z",
@@ -305,14 +313,6 @@
           "dur": "23 min",
           "audio": "https://anchor.fm/s/f30ae8a0/podcast/play/128029351/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-25%2F434918812-44100-2-23302f65539c7.mp3",
           "apple": "https://podcasts.apple.com/us/podcast/smu-vs-cal-postgame-mustangs-dominate-2nd-half-in-59-20-win/id1734256145?i=1000798012420"
-        },
-        {
-          "id": "79a0a2fb65",
-          "title": "SMU vs. Cal Preview: Can the Mustangs Finally Pull Away?",
-          "published": "2026-10-23T11:00:00Z",
-          "dur": "23 min",
-          "audio": "https://anchor.fm/s/f30ae8a0/podcast/play/127932765/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-23%2F434792630-44100-2-e8e46c9688d81.mp3",
-          "apple": "https://podcasts.apple.com/us/podcast/smu-vs-cal-preview-can-the-mustangs-finally-pull-away/id1734256145?i=1000797771417"
         }
       ]
     },
@@ -739,6 +739,10 @@
   ],
   "new": [
     {
+      "key": "mustang-mood",
+      "id": "1c5e25c62b"
+    },
+    {
       "key": "locked-on-smu",
       "id": "58c4e173e2"
     },
@@ -781,10 +785,6 @@
     {
       "key": "mustang-mood",
       "id": "7f68d6c57f"
-    },
-    {
-      "key": "locked-on-smu",
-      "id": "4a69562839"
     }
   ]
 }
