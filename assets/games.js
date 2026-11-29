@@ -43,14 +43,12 @@ window.MP=window.MP||{};MP.GAMES={
 "ko": "2026-11-28T14:30:00-06:00",
 "tv": "ACC Network",
 "radio": "KTCK 96.7 FM/1310 AM & SiriusXM",
-"res": null,
+"res": "L 34-35",
 "links": {
-"watch": "https://www.espn.com/search/_/q/smu/o/watch/appearance/dark",
-"listen": "https://smumustangs.com/showcase?Live=5386",
-"stats": "https://stats.statbroadcast.com/broadcast/?id=673178&vislive=smu",
+"recap": "https://smumustangs.com/news/2026/11/28/football-mustangs-fall-at-stanford-35-34",
+"program": "https://digitalprograms.learfield.com/smuni/football/23118/",
 "gamecenter": "https://smumustangs.com/game-center/14457"
-},
-"sb": 673178
+}
 },
 {
 "id": "mbb-14700",

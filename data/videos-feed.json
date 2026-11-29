@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:27:04Z",
+  "updated": "2026-11-29T00:30:50Z",
   "source": "Public YouTube RSS feeds, checked embeddable via YouTube oEmbed. Built by tools/fetch_youtube.py.",
   "rows": [
     {
@@ -113,7 +113,7 @@
           "id": "SOlov2iwjWQ",
           "title": "SMU Football: Media Availability - Rhett Lashlee and Kevin Jennings 11-24-26",
           "published": "2026-11-24T19:57:15+00:00",
-          "views": 289,
+          "views": 290,
           "dur": "10:22"
         },
         {
@@ -288,7 +288,7 @@
           "id": "YvdVvQBrDEg",
           "title": "Oziyah Sellers on Chasing Steph Curry, His Sweet 16 Run & Choosing SMU | The Five",
           "published": "2026-11-25T22:00:06+00:00",
-          "views": 65,
+          "views": 68,
           "dur": "17:19"
         },
         {
@@ -363,6 +363,12 @@
       "url": "https://www.youtube.com/@smumustangson3",
       "videos": [
         {
+          "id": "V1jPjFwrMEA",
+          "title": "Rhett Lashlee addresses SMU's blown lead to Stanford, 3rd straight loss to end 2026 season",
+          "published": "2026-11-29T00:21:40+00:00",
+          "views": 103
+        },
+        {
           "id": "3tA8vL2vh0Q",
           "title": "Latest SMU recruiting buzz | Previewing upcoming transfer portal window",
           "published": "2026-11-28T19:00:30+00:00",
@@ -395,7 +401,7 @@
           "id": "KJ8Z2uC9Z18",
           "title": "SMU at Stanford game preview, predictions for Week 13 | Must-win for Rhett Lashlee?",
           "published": "2026-11-26T06:00:27+00:00",
-          "views": 538,
+          "views": 539,
           "dur": "1:13:30"
         },
         {
@@ -437,15 +443,8 @@
           "id": "tiPMAQpRaI4",
           "title": "SMU Football Recruiting, Transfer Portal Update | Sam Erger talks SMU Volleyball, Postseason Goals",
           "published": "2026-11-24T01:29:03+00:00",
-          "views": 825,
-          "dur": "45:18"
-        },
-        {
-          "id": "yDhf2elu4No",
-          "title": "SMU at Notre Dame Game Recap, Breakdown | QB Chronicles Podcast",
-          "published": "2026-11-23T17:00:29+00:00",
-          "dur": "25:50",
-          "views": 328
+          "dur": "45:18",
+          "views": 825
         }
       ]
     },
@@ -577,7 +576,7 @@
           "id": "mbsnelZEcOg",
           "title": "SMU Volleyball vs. Louisville: Can the Mustangs Take Down the No. 3 Cardinals?",
           "published": "2026-11-11T13:26:45+00:00",
-          "views": 92,
+          "views": 93,
           "dur": "23:57"
         },
         {
@@ -766,6 +765,12 @@
       "broad": true,
       "videos": [
         {
+          "id": "90E7_5MOc4A",
+          "title": "SMU vs. Stanford Game Highlights | 2026 ACC Football",
+          "published": "2026-11-29T00:26:24+00:00",
+          "views": 17
+        },
+        {
           "id": "4chvqnbsFzA",
           "title": "LSU vs. SMU Game Highlights | 2026-27 ACC Men's Basketball",
           "published": "2026-11-27T03:16:21+00:00",
@@ -841,13 +846,6 @@
           "published": "2026-11-20T17:00:20+00:00",
           "dur": "1:09:44",
           "views": 32
-        },
-        {
-          "id": "E1pJkUGVcQk",
-          "title": "SMU Guard Billy White III Highlights vs. Oral Roberts",
-          "published": "2026-11-18T03:47:14+00:00",
-          "dur": "1:51",
-          "views": 219
         }
       ]
     },
@@ -951,16 +949,20 @@
   ],
   "new": [
     {
+      "key": "acc-digital-network",
+      "id": "90E7_5MOc4A"
+    },
+    {
+      "key": "on-the-pony-express",
+      "id": "V1jPjFwrMEA"
+    },
+    {
       "key": "on-the-pony-express",
       "id": "3tA8vL2vh0Q"
     },
     {
       "key": "on-the-pony-express",
       "id": "fuYOuvev1YI"
-    },
-    {
-      "key": "on-the-pony-express",
-      "id": "AHTwqELJ9iY"
     },
     {
       "key": "locked-on-smu",
@@ -993,10 +995,6 @@
     {
       "key": "locked-on-smu",
       "id": "TJycGZlHScU"
-    },
-    {
-      "key": "mustang-studios",
-      "id": "CfpqHRxrv2U"
     }
   ]
 }
