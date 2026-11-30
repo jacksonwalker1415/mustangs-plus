@@ -722,12 +722,13 @@ window.MP=window.MP||{};MP.GAMES={
 "ko": "2026-11-29T17:00:00-06:00",
 "tv": "ACCN",
 "radio": "SMU App/The Varsity/SiriusXM",
-"res": null,
+"res": "W 73-63",
 "links": {
+"program": "https://digitalprograms.learfield.com/smuni/wbball/22903",
+"gamecenter": "https://smumustangs.com/game-center/14756",
 "watch": "https://www.espn.com/watch/player/_/id/10306096-3d94-42bb-b357-c2fb3ee191c4",
 "listen": "https://smumustangs.com/showcase/?Live=5450",
-"stats": "https://smumustangs.com/sidearmstats/wbball/summary",
-"gamecenter": "https://smumustangs.com/game-center/14756"
+"stats": "https://smumustangs.com/sidearmstats/wbball/summary"
 },
 "note": "ACC Home Opener"
 },
