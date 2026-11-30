@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:30:37Z",
+  "updated": "2026-11-30T02:33:11Z",
   "source": "Public YouTube RSS feeds, checked embeddable via YouTube oEmbed. Built by tools/fetch_youtube.py.",
   "rows": [
     {
@@ -96,24 +96,37 @@
       "url": "https://www.youtube.com/@SMUMustangs",
       "videos": [
         {
+          "id": "CDbTHL9QeKY",
+          "title": "SMU Women's Basketball Game Highlights vs Virginia 11-29-2026",
+          "published": "2026-11-30T02:26:39+00:00",
+          "views": 0,
+          "dur": "6:07"
+        },
+        {
+          "id": "YAM-cOc97bk",
+          "title": "SMU Women's Basketball: Post Game Press Conference vs UVA 11-29-26",
+          "published": "2026-11-30T01:49:23+00:00",
+          "views": 12
+        },
+        {
           "id": "PzX459oiJv0",
           "title": "SMU Men's Soccer Game Highlights vs Wisconsin 11-28-2026",
           "published": "2026-11-29T15:56:45+00:00",
-          "views": 40,
+          "views": 62,
           "dur": "3:40"
         },
         {
           "id": "1HEn2TEnRqk",
           "title": "SMU Football: Postgame Press Conference at Stanford 11-28-26",
           "published": "2026-11-29T04:24:19+00:00",
-          "views": 428,
+          "views": 466,
           "dur": "10:10"
         },
         {
           "id": "_ZewBfgJrPM",
           "title": "SMU Men's Soccer Post Game Press Conference vs Wisconsin 11-28-2026",
           "published": "2026-11-29T03:53:50+00:00",
-          "views": 113,
+          "views": 136,
           "dur": "20:06"
         },
         {
@@ -164,20 +177,6 @@
           "published": "2026-11-22T18:14:48+00:00",
           "views": 68,
           "dur": "5:03"
-        },
-        {
-          "id": "WTZOIccWfUI",
-          "title": "SMU Football: Postgame Press Conference at Notre Dame 11-21-26",
-          "published": "2026-11-22T04:41:45+00:00",
-          "views": 2545,
-          "dur": "13:40"
-        },
-        {
-          "id": "cQfFCWYm65g",
-          "title": "SMU Women's Basketball: Post Game Press Conference vs GCU 11-21-26",
-          "published": "2026-11-22T02:02:55+00:00",
-          "views": 155,
-          "dur": "11:22"
         }
       ]
     },
@@ -253,7 +252,7 @@
           "id": "QyNyJTuz_sA",
           "title": "UNTOLD: Brandon Booker & La'Modrick Spencer - Episode 2 | SMU Football",
           "published": "2026-08-11T00:39:38+00:00",
-          "views": 3387,
+          "views": 3390,
           "dur": "21:39"
         },
         {
@@ -366,14 +365,14 @@
           "id": "vvvV2g2BxXM",
           "title": "The Mustang Mood: Stanford Postgame Reaction",
           "published": "2026-11-29T15:30:13+00:00",
-          "views": 218,
+          "views": 272,
           "dur": "22:44"
         },
         {
           "id": "AiuLLrpGQ_c",
           "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
           "published": "2026-11-27T19:40:19+00:00",
-          "views": 1208,
+          "views": 1255,
           "dur": "46:38"
         },
         {
@@ -394,7 +393,7 @@
           "id": "3tA8vL2vh0Q",
           "title": "Latest SMU recruiting buzz | Previewing upcoming transfer portal window",
           "published": "2026-11-28T19:00:30+00:00",
-          "views": 444,
+          "views": 476,
           "dur": "18:48"
         },
         {
@@ -408,7 +407,7 @@
           "id": "AHTwqELJ9iY",
           "title": "SMU - Stanford predictions | Mustangs keys to victory",
           "published": "2026-11-28T11:59:46+00:00",
-          "views": 184,
+          "views": 185,
           "dur": "13:22"
         },
         {
@@ -458,7 +457,7 @@
           "id": "6C8sBVrhfXE",
           "title": "COLLAPSE: SMU Mustangs BLOW Late Lead to Stanford, Finish DISAPPOINTING Season at 7-5",
           "published": "2026-11-29T19:30:10+00:00",
-          "views": 274,
+          "views": 340,
           "dur": "20:31"
         },
         {
@@ -769,14 +768,14 @@
           "id": "RnHkMn6kQXk",
           "title": "Virginia vs. SMU Condensed Game | 2026-27 ACC Women’s Basketball",
           "published": "2026-11-30T01:26:22+00:00",
-          "views": 2,
+          "views": 83,
           "dur": "11:50"
         },
         {
           "id": "InbPDuFJ0IU",
           "title": "Virginia vs. SMU Game Highlights | 2026-27 ACC Women’s Basketball",
           "published": "2026-11-30T01:24:10+00:00",
-          "views": 10,
+          "views": 64,
           "dur": "9:05"
         },
         {
@@ -950,6 +949,14 @@
   ],
   "new": [
     {
+      "key": "smu-mustangs",
+      "id": "CDbTHL9QeKY"
+    },
+    {
+      "key": "smu-mustangs",
+      "id": "YAM-cOc97bk"
+    },
+    {
       "key": "acc-digital-network",
       "id": "RnHkMn6kQXk"
     },
@@ -988,14 +995,6 @@
     {
       "key": "acc-digital-network",
       "id": "bOLtsxa6MM0"
-    },
-    {
-      "key": "acc-digital-network",
-      "id": "C2slPmRwGyU"
-    },
-    {
-      "key": "on-the-pony-express",
-      "id": "54Lolfq0ctY"
     }
   ]
 }

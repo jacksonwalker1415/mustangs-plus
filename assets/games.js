@@ -724,6 +724,8 @@ window.MP=window.MP||{};MP.GAMES={
 "radio": "SMU App/The Varsity/SiriusXM",
 "res": "W 73-63",
 "links": {
+"box": "https://smumustangs.com/sports/womens-basketball/stats/2026-27/virginia/boxscore/14756",
+"recap": "https://smumustangs.com/news/2026/11/29/womens-basketball-ezebilos-historic-day-leads-mustangs-to-a-73-63-win-over-virginia",
 "program": "https://digitalprograms.learfield.com/smuni/wbball/22903",
 "gamecenter": "https://smumustangs.com/game-center/14756",
 "watch": "https://www.espn.com/watch/player/_/id/10306096-3d94-42bb-b357-c2fb3ee191c4",
