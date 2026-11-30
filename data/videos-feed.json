@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T06:26:17Z",
+  "updated": "2026-11-30T12:20:38Z",
   "source": "Public YouTube RSS feeds, checked embeddable via YouTube oEmbed. Built by tools/fetch_youtube.py.",
   "rows": [
     {
@@ -99,42 +99,42 @@
           "id": "CDbTHL9QeKY",
           "title": "SMU Women's Basketball Game Highlights vs Virginia 11-29-2026",
           "published": "2026-11-30T02:26:39+00:00",
-          "views": 18,
+          "views": 33,
           "dur": "6:07"
         },
         {
           "id": "YAM-cOc97bk",
           "title": "SMU Women's Basketball: Post Game Press Conference vs UVA 11-29-26",
           "published": "2026-11-30T01:49:23+00:00",
-          "views": 54,
+          "views": 106,
           "dur": "11:15"
         },
         {
           "id": "PzX459oiJv0",
           "title": "SMU Men's Soccer Game Highlights vs Wisconsin 11-28-2026",
           "published": "2026-11-29T15:56:45+00:00",
-          "views": 97,
+          "views": 140,
           "dur": "3:40"
         },
         {
           "id": "1HEn2TEnRqk",
           "title": "SMU Football: Postgame Press Conference at Stanford 11-28-26",
           "published": "2026-11-29T04:24:19+00:00",
-          "views": 540,
+          "views": 609,
           "dur": "10:10"
         },
         {
           "id": "_ZewBfgJrPM",
           "title": "SMU Men's Soccer Post Game Press Conference vs Wisconsin 11-28-2026",
           "published": "2026-11-29T03:53:50+00:00",
-          "views": 151,
+          "views": 155,
           "dur": "20:06"
         },
         {
           "id": "kwEsN7-xQG8",
           "title": "SMU Volleyball Post-Match Press Conference vs. Georgia Tech 11-25-26",
           "published": "2026-11-25T22:43:20+00:00",
-          "views": 82,
+          "views": 83,
           "dur": "13:46"
         },
         {
@@ -148,7 +148,7 @@
           "id": "SOlov2iwjWQ",
           "title": "SMU Football: Media Availability - Rhett Lashlee and Kevin Jennings 11-24-26",
           "published": "2026-11-24T19:57:15+00:00",
-          "views": 304,
+          "views": 307,
           "dur": "10:22"
         },
         {
@@ -190,21 +190,21 @@
           "id": "9BzaQQ7QHIE",
           "title": "The Virginia Tech Mini-Movie | SMU Football",
           "published": "2026-11-10T00:45:09+00:00",
-          "views": 2498,
+          "views": 2500,
           "dur": "10:24"
         },
         {
           "id": "sSnTjD7Oz0Q",
           "title": "The Cal Mini-Movie | SMU Football",
           "published": "2026-10-26T23:45:09+00:00",
-          "views": 3936,
+          "views": 3937,
           "dur": "12:01"
         },
         {
           "id": "n6hrPe-QoLs",
           "title": "The Virginia Mini-Movie | SMU Football",
           "published": "2026-10-19T23:45:06+00:00",
-          "views": 2861,
+          "views": 2862,
           "dur": "14:09"
         },
         {
@@ -225,7 +225,7 @@
           "id": "Ry_Z_n8biCU",
           "title": "The UC Davis Mini-Movie | SMU Football",
           "published": "2026-09-14T23:55:51+00:00",
-          "views": 3800,
+          "views": 3801,
           "dur": "10:30"
         },
         {
@@ -281,7 +281,7 @@
           "id": "hL67uUSLRE0",
           "title": "SMU's Notre Dame Fallout, Stanford Preview & Basketball's Biggest Test | The 214",
           "published": "2026-11-27T17:00:09+00:00",
-          "views": 65,
+          "views": 69,
           "dur": "22:07"
         },
         {
@@ -295,7 +295,7 @@
           "id": "CfpqHRxrv2U",
           "title": "NBA Dreams, Transfer Portal Journeys & SMU's March Madness Goals | The Five",
           "published": "2026-11-25T00:00:10+00:00",
-          "views": 142,
+          "views": 148,
           "dur": "32:35"
         },
         {
@@ -366,35 +366,35 @@
           "id": "vvvV2g2BxXM",
           "title": "The Mustang Mood: Stanford Postgame Reaction",
           "published": "2026-11-29T15:30:13+00:00",
-          "views": 295,
+          "views": 365,
           "dur": "22:44"
         },
         {
           "id": "AiuLLrpGQ_c",
           "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
           "published": "2026-11-27T19:40:19+00:00",
-          "views": 1302,
+          "views": 1348,
           "dur": "46:38"
         },
         {
           "id": "54Lolfq0ctY",
           "title": "Kevin Jennings, Ahmaad Moses talk SMU loss to Stanford",
           "published": "2026-11-29T00:36:38+00:00",
-          "views": 422,
+          "views": 437,
           "dur": "2:38"
         },
         {
           "id": "V1jPjFwrMEA",
           "title": "Rhett Lashlee addresses SMU's blown lead to Stanford, 3rd straight loss to end 2026 season",
           "published": "2026-11-29T00:21:40+00:00",
-          "views": 1304,
+          "views": 1373,
           "dur": "6:18"
         },
         {
           "id": "3tA8vL2vh0Q",
           "title": "Latest SMU recruiting buzz | Previewing upcoming transfer portal window",
           "published": "2026-11-28T19:00:30+00:00",
-          "views": 511,
+          "views": 542,
           "dur": "18:48"
         },
         {
@@ -408,14 +408,14 @@
           "id": "AHTwqELJ9iY",
           "title": "SMU - Stanford predictions | Mustangs keys to victory",
           "published": "2026-11-28T11:59:46+00:00",
-          "views": 187,
+          "views": 199,
           "dur": "13:22"
         },
         {
           "id": "356IWK15bTY",
           "title": "Breaking down new SMU OL commit Jack Schein | SMU Football Recruiting News",
           "published": "2026-11-27T19:35:34+00:00",
-          "views": 165,
+          "views": 168,
           "dur": "6:07",
           "nomax": true
         },
@@ -423,14 +423,14 @@
           "id": "KJ8Z2uC9Z18",
           "title": "SMU at Stanford game preview, predictions for Week 13 | Must-win for Rhett Lashlee?",
           "published": "2026-11-26T06:00:27+00:00",
-          "views": 554,
+          "views": 560,
           "dur": "1:13:30"
         },
         {
           "id": "3ByQY1P8exU",
           "title": "Walking 'Strong with Bill Armstrong: SMU's loss to Notre Dame, 'Walking Sonny Dykes' out the door",
           "published": "2026-11-25T22:53:15+00:00",
-          "views": 1508,
+          "views": 1511,
           "dur": "30:11"
         },
         {
@@ -458,35 +458,35 @@
           "id": "6C8sBVrhfXE",
           "title": "COLLAPSE: SMU Mustangs BLOW Late Lead to Stanford, Finish DISAPPOINTING Season at 7-5",
           "published": "2026-11-29T19:30:10+00:00",
-          "views": 435,
+          "views": 509,
           "dur": "20:31"
         },
         {
           "id": "180HC2Zh7dk",
           "title": "SMU Must CONTAIN Stanford's Number One Option Micah Ford | Can they Start Fast?",
           "published": "2026-11-27T19:00:10+00:00",
-          "views": 221,
+          "views": 223,
           "dur": "29:13"
         },
         {
           "id": "TJycGZlHScU",
           "title": "FINISH: Notre Dame LOSS Leaves SMU FACING TOUGH TRUTHS—Can Mustangs Finish STRONG?",
           "published": "2026-11-25T15:00:06+00:00",
-          "views": 371,
+          "views": 377,
           "dur": "34:47"
         },
         {
           "id": "zC9COACVreU",
           "title": "CHANGE: Should SMU BENCH Kevin Jennings for Ty Hawkins In Final Two Games?",
           "published": "2026-11-24T14:00:07+00:00",
-          "views": 382,
+          "views": 384,
           "dur": "27:57"
         },
         {
           "id": "fTdP8r_otSw",
           "title": "EXECUTION: Kevin Jennings's, SMU's SQUANDERED Red Zone Chances Against Notre Dame DOOM The Mustangs",
           "published": "2026-11-23T14:00:08+00:00",
-          "views": 470,
+          "views": 473,
           "dur": "29:41"
         },
         {
@@ -514,7 +514,7 @@
           "id": "5rubqiFcsB0",
           "title": "PROBLEM: Is It Time to QUESTION Rhett Lashlee's Coordinator Hires? The Numbers Say IT MIGHT",
           "published": "2026-11-17T14:00:06+00:00",
-          "views": 570,
+          "views": 572,
           "dur": "30:36"
         },
         {
@@ -549,7 +549,7 @@
           "id": "ipOxjUIFF8E",
           "title": "SMU Football: Stanford Postgame Reaction",
           "published": "2026-11-29T01:20:37+00:00",
-          "views": 410,
+          "views": 442,
           "dur": "22:44"
         },
         {
@@ -769,14 +769,14 @@
           "id": "RnHkMn6kQXk",
           "title": "Virginia vs. SMU Condensed Game | 2026-27 ACC Women’s Basketball",
           "published": "2026-11-30T01:26:22+00:00",
-          "views": 885,
+          "views": 1155,
           "dur": "11:50"
         },
         {
           "id": "InbPDuFJ0IU",
           "title": "Virginia vs. SMU Game Highlights | 2026-27 ACC Women’s Basketball",
           "published": "2026-11-30T01:24:10+00:00",
-          "views": 508,
+          "views": 636,
           "dur": "9:05"
         },
         {
