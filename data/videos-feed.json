@@ -1,1001 +1,1001 @@
 {
-  "updated": "2026-11-30T12:20:38Z",
-  "source": "Public YouTube RSS feeds, checked embeddable via YouTube oEmbed. Built by tools/fetch_youtube.py.",
-  "rows": [
+ "updated": "2026-11-30T19:27:45Z",
+ "source": "Public YouTube RSS feeds, checked embeddable via YouTube oEmbed. Built by tools/fetch_youtube.py.",
+ "rows": [
+  {
+   "key": "smu-mustangs",
+   "name": "SMU Mustangs",
+   "url": "https://www.youtube.com/@SMUMustangs",
+   "channels": [
+    "smu-mustangs"
+   ]
+  },
+  {
+   "key": "smu-football",
+   "name": "SMU Football",
+   "url": "https://www.youtube.com/@SMUFB",
+   "channels": [
+    "smu-football"
+   ]
+  },
+  {
+   "key": "mustang-studios",
+   "name": "Mustang Studios",
+   "url": "https://www.youtube.com/@MustangStudiosCo",
+   "channels": [
+    "mustang-studios"
+   ]
+  },
+  {
+   "key": "on-the-pony-express",
+   "name": "On The Pony Express",
+   "url": "https://www.youtube.com/@smumustangson3",
+   "channels": [
+    "on-the-pony-express"
+   ]
+  },
+  {
+   "key": "locked-on-smu",
+   "name": "Locked On SMU",
+   "url": "https://www.youtube.com/@LockedOnSMU",
+   "channels": [
+    "locked-on-smu"
+   ]
+  },
+  {
+   "key": "mustang-mood",
+   "name": "The Mustang Mood",
+   "url": "https://www.youtube.com/@TheMustangMood",
+   "channels": [
+    "mustang-mood"
+   ]
+  },
+  {
+   "key": "all-access-am",
+   "name": "All-Access AM",
+   "url": "https://www.youtube.com/@All-AccessAM",
+   "channels": [
+    "all-access-am"
+   ]
+  },
+  {
+   "key": "pony-up-productions",
+   "name": "Pony Up Productions",
+   "url": "https://www.youtube.com/@PonyUpProductions",
+   "channels": [
+    "pony-up-productions"
+   ]
+  },
+  {
+   "key": "acc-media",
+   "name": "ACC media",
+   "url": null,
+   "channels": [
+    "acc-digital-network",
+    "locked-on-acc"
+   ]
+  },
+  {
+   "key": "dallas-media",
+   "name": "Dallas media",
+   "url": null,
+   "channels": [
+    "wfaa",
+    "fox4",
+    "nbcdfw",
+    "cbstexas",
+    "dallasnews",
+    "1053thefan"
+   ]
+  }
+ ],
+ "channels": [
+  {
+   "key": "smu-mustangs",
+   "name": "SMU Mustangs",
+   "url": "https://www.youtube.com/@SMUMustangs",
+   "videos": [
     {
-      "key": "smu-mustangs",
-      "name": "SMU Mustangs",
-      "url": "https://www.youtube.com/@SMUMustangs",
-      "channels": [
-        "smu-mustangs"
-      ]
+     "id": "CDbTHL9QeKY",
+     "title": "SMU Women's Basketball Game Highlights vs Virginia 11-29-2026",
+     "published": "2026-11-30T02:26:39+00:00",
+     "views": 41,
+     "dur": "6:07"
     },
     {
-      "key": "smu-football",
-      "name": "SMU Football",
-      "url": "https://www.youtube.com/@SMUFB",
-      "channels": [
-        "smu-football"
-      ]
+     "id": "YAM-cOc97bk",
+     "title": "SMU Women's Basketball: Post Game Press Conference vs UVA 11-29-26",
+     "published": "2026-11-30T01:49:23+00:00",
+     "views": 131,
+     "dur": "11:15"
     },
     {
-      "key": "mustang-studios",
-      "name": "Mustang Studios",
-      "url": "https://www.youtube.com/@MustangStudiosCo",
-      "channels": [
-        "mustang-studios"
-      ]
+     "id": "PzX459oiJv0",
+     "title": "SMU Men's Soccer Game Highlights vs Wisconsin 11-28-2026",
+     "published": "2026-11-29T15:56:45+00:00",
+     "views": 146,
+     "dur": "3:40"
     },
     {
-      "key": "on-the-pony-express",
-      "name": "On The Pony Express",
-      "url": "https://www.youtube.com/@smumustangson3",
-      "channels": [
-        "on-the-pony-express"
-      ]
+     "id": "1HEn2TEnRqk",
+     "title": "SMU Football: Postgame Press Conference at Stanford 11-28-26",
+     "published": "2026-11-29T04:24:19+00:00",
+     "views": 617,
+     "dur": "10:10"
     },
     {
-      "key": "locked-on-smu",
-      "name": "Locked On SMU",
-      "url": "https://www.youtube.com/@LockedOnSMU",
-      "channels": [
-        "locked-on-smu"
-      ]
+     "id": "_ZewBfgJrPM",
+     "title": "SMU Men's Soccer Post Game Press Conference vs Wisconsin 11-28-2026",
+     "published": "2026-11-29T03:53:50+00:00",
+     "views": 165,
+     "dur": "20:06"
     },
     {
-      "key": "mustang-mood",
-      "name": "The Mustang Mood",
-      "url": "https://www.youtube.com/@TheMustangMood",
-      "channels": [
-        "mustang-mood"
-      ]
+     "id": "kwEsN7-xQG8",
+     "title": "SMU Volleyball Post-Match Press Conference vs. Georgia Tech 11-25-26",
+     "published": "2026-11-25T22:43:20+00:00",
+     "views": 83,
+     "dur": "13:46"
     },
     {
-      "key": "all-access-am",
-      "name": "All-Access AM",
-      "url": "https://www.youtube.com/@All-AccessAM",
-      "channels": [
-        "all-access-am"
-      ]
+     "id": "mL1CvySpnys",
+     "title": "SMU Volleyball Match Highlights vs. Georgia Tech 11-25-26",
+     "published": "2026-11-25T21:48:52+00:00",
+     "views": 300,
+     "dur": "6:14"
     },
     {
-      "key": "pony-up-productions",
-      "name": "Pony Up Productions",
-      "url": "https://www.youtube.com/@PonyUpProductions",
-      "channels": [
-        "pony-up-productions"
-      ]
+     "id": "SOlov2iwjWQ",
+     "title": "SMU Football: Media Availability - Rhett Lashlee and Kevin Jennings 11-24-26",
+     "published": "2026-11-24T19:57:15+00:00",
+     "views": 307,
+     "dur": "10:22"
     },
     {
-      "key": "acc-media",
-      "name": "ACC media",
-      "url": null,
-      "channels": [
-        "acc-digital-network",
-        "locked-on-acc"
-      ]
+     "id": "lBZ-Nf4wEZo",
+     "title": "SMU Men's Soccer Game Highlights vs Bryant 11-22-2026",
+     "published": "2026-11-23T18:18:36+00:00",
+     "views": 215,
+     "dur": "4:57"
     },
     {
-      "key": "dallas-media",
-      "name": "Dallas media",
-      "url": null,
-      "channels": [
-        "wfaa",
-        "fox4",
-        "nbcdfw",
-        "cbstexas",
-        "dallasnews",
-        "1053thefan"
-      ]
+     "id": "QtN2OvjTgzA",
+     "title": "SMU Men's Soccer Post Game Press Conference vs Bryant 11-22-2026",
+     "published": "2026-11-23T04:24:04+00:00",
+     "views": 170,
+     "dur": "21:46"
+    },
+    {
+     "id": "lh0Xu9Oh0L4",
+     "title": "SMU Volleyball Match Highlights vs. Virginia 11-22-26",
+     "published": "2026-11-22T19:37:44+00:00",
+     "views": 149,
+     "dur": "5:55"
+    },
+    {
+     "id": "YYhRpeZl55Q",
+     "title": "SMU Women's Basketball Game Highlights vs Grand Canyon 11-21-26",
+     "published": "2026-11-22T18:14:48+00:00",
+     "views": 68,
+     "dur": "5:03"
     }
-  ],
-  "channels": [
+   ]
+  },
+  {
+   "key": "smu-football",
+   "name": "SMU Football",
+   "url": "https://www.youtube.com/@SMUFB",
+   "videos": [
     {
-      "key": "smu-mustangs",
-      "name": "SMU Mustangs",
-      "url": "https://www.youtube.com/@SMUMustangs",
-      "videos": [
-        {
-          "id": "CDbTHL9QeKY",
-          "title": "SMU Women's Basketball Game Highlights vs Virginia 11-29-2026",
-          "published": "2026-11-30T02:26:39+00:00",
-          "views": 33,
-          "dur": "6:07"
-        },
-        {
-          "id": "YAM-cOc97bk",
-          "title": "SMU Women's Basketball: Post Game Press Conference vs UVA 11-29-26",
-          "published": "2026-11-30T01:49:23+00:00",
-          "views": 106,
-          "dur": "11:15"
-        },
-        {
-          "id": "PzX459oiJv0",
-          "title": "SMU Men's Soccer Game Highlights vs Wisconsin 11-28-2026",
-          "published": "2026-11-29T15:56:45+00:00",
-          "views": 140,
-          "dur": "3:40"
-        },
-        {
-          "id": "1HEn2TEnRqk",
-          "title": "SMU Football: Postgame Press Conference at Stanford 11-28-26",
-          "published": "2026-11-29T04:24:19+00:00",
-          "views": 609,
-          "dur": "10:10"
-        },
-        {
-          "id": "_ZewBfgJrPM",
-          "title": "SMU Men's Soccer Post Game Press Conference vs Wisconsin 11-28-2026",
-          "published": "2026-11-29T03:53:50+00:00",
-          "views": 155,
-          "dur": "20:06"
-        },
-        {
-          "id": "kwEsN7-xQG8",
-          "title": "SMU Volleyball Post-Match Press Conference vs. Georgia Tech 11-25-26",
-          "published": "2026-11-25T22:43:20+00:00",
-          "views": 83,
-          "dur": "13:46"
-        },
-        {
-          "id": "mL1CvySpnys",
-          "title": "SMU Volleyball Match Highlights vs. Georgia Tech 11-25-26",
-          "published": "2026-11-25T21:48:52+00:00",
-          "views": 300,
-          "dur": "6:14"
-        },
-        {
-          "id": "SOlov2iwjWQ",
-          "title": "SMU Football: Media Availability - Rhett Lashlee and Kevin Jennings 11-24-26",
-          "published": "2026-11-24T19:57:15+00:00",
-          "views": 307,
-          "dur": "10:22"
-        },
-        {
-          "id": "lBZ-Nf4wEZo",
-          "title": "SMU Men's Soccer Game Highlights vs Bryant 11-22-2026",
-          "published": "2026-11-23T18:18:36+00:00",
-          "views": 213,
-          "dur": "4:57"
-        },
-        {
-          "id": "QtN2OvjTgzA",
-          "title": "SMU Men's Soccer Post Game Press Conference vs Bryant 11-22-2026",
-          "published": "2026-11-23T04:24:04+00:00",
-          "views": 170,
-          "dur": "21:46"
-        },
-        {
-          "id": "lh0Xu9Oh0L4",
-          "title": "SMU Volleyball Match Highlights vs. Virginia 11-22-26",
-          "published": "2026-11-22T19:37:44+00:00",
-          "views": 148,
-          "dur": "5:55"
-        },
-        {
-          "id": "YYhRpeZl55Q",
-          "title": "SMU Women's Basketball Game Highlights vs Grand Canyon 11-21-26",
-          "published": "2026-11-22T18:14:48+00:00",
-          "views": 68,
-          "dur": "5:03"
-        }
-      ]
+     "id": "9BzaQQ7QHIE",
+     "title": "The Virginia Tech Mini-Movie | SMU Football",
+     "published": "2026-11-10T00:45:09+00:00",
+     "views": 2500,
+     "dur": "10:24"
     },
     {
-      "key": "smu-football",
-      "name": "SMU Football",
-      "url": "https://www.youtube.com/@SMUFB",
-      "videos": [
-        {
-          "id": "9BzaQQ7QHIE",
-          "title": "The Virginia Tech Mini-Movie | SMU Football",
-          "published": "2026-11-10T00:45:09+00:00",
-          "views": 2500,
-          "dur": "10:24"
-        },
-        {
-          "id": "sSnTjD7Oz0Q",
-          "title": "The Cal Mini-Movie | SMU Football",
-          "published": "2026-10-26T23:45:09+00:00",
-          "views": 3937,
-          "dur": "12:01"
-        },
-        {
-          "id": "n6hrPe-QoLs",
-          "title": "The Virginia Mini-Movie | SMU Football",
-          "published": "2026-10-19T23:45:06+00:00",
-          "views": 2862,
-          "dur": "14:09"
-        },
-        {
-          "id": "uArmMAjtgLI",
-          "title": "The Boston College Mini-Movie | SMU Football",
-          "published": "2026-10-05T23:50:08+00:00",
-          "views": 2012,
-          "dur": "9:35"
-        },
-        {
-          "id": "6Ccxu_bdZSk",
-          "title": "The Missouri State Mini-Movie | SMU Football",
-          "published": "2026-09-28T23:55:53+00:00",
-          "views": 2156,
-          "dur": "10:11"
-        },
-        {
-          "id": "Ry_Z_n8biCU",
-          "title": "The UC Davis Mini-Movie | SMU Football",
-          "published": "2026-09-14T23:55:51+00:00",
-          "views": 3801,
-          "dur": "10:30"
-        },
-        {
-          "id": "d5NzYNQRgPE",
-          "title": "The Florida State Mini-Movie | SMU Football",
-          "published": "2026-09-10T00:51:17+00:00",
-          "views": 15589,
-          "dur": "19:34"
-        },
-        {
-          "id": "8GSDjGx6S88",
-          "title": "UNTOLD: Aakil Washington & Jarvis Lee Jr - Episode 4 | SMU Football",
-          "published": "2026-08-25T00:19:30+00:00",
-          "views": 1639,
-          "dur": "28:28"
-        },
-        {
-          "id": "hm7glDX8m9Q",
-          "title": "UNTOLD: Jordyn Adams - Episode 3 | SMU Football",
-          "published": "2026-08-18T00:00:06+00:00",
-          "views": 3970,
-          "dur": "34:46"
-        },
-        {
-          "id": "QyNyJTuz_sA",
-          "title": "UNTOLD: Brandon Booker & La'Modrick Spencer - Episode 2 | SMU Football",
-          "published": "2026-08-11T00:39:38+00:00",
-          "views": 3394,
-          "dur": "21:39"
-        },
-        {
-          "id": "sKntLM77nJE",
-          "title": "UNTOLD: Brandon Miyazono & Yamir Knight - Episode 1 | SMU Football",
-          "published": "2026-08-03T23:08:26+00:00",
-          "views": 3179,
-          "dur": "13:53"
-        },
-        {
-          "id": "2p2wYUVLATc",
-          "title": "Every 2025 Mini-Movie | SMU Football",
-          "published": "2026-02-04T01:12:00+00:00",
-          "views": 3224,
-          "dur": "1:21:59"
-        }
-      ]
+     "id": "sSnTjD7Oz0Q",
+     "title": "The Cal Mini-Movie | SMU Football",
+     "published": "2026-10-26T23:45:09+00:00",
+     "views": 3939,
+     "dur": "12:01"
     },
     {
-      "key": "mustang-studios",
-      "name": "Mustang Studios",
-      "url": "https://www.youtube.com/@MustangStudiosCo",
-      "videos": [
-        {
-          "id": "hL67uUSLRE0",
-          "title": "SMU's Notre Dame Fallout, Stanford Preview & Basketball's Biggest Test | The 214",
-          "published": "2026-11-27T17:00:09+00:00",
-          "views": 69,
-          "dur": "22:07"
-        },
-        {
-          "id": "YvdVvQBrDEg",
-          "title": "Oziyah Sellers on Chasing Steph Curry, His Sweet 16 Run & Choosing SMU | The Five",
-          "published": "2026-11-25T22:00:06+00:00",
-          "views": 79,
-          "dur": "17:19"
-        },
-        {
-          "id": "CfpqHRxrv2U",
-          "title": "NBA Dreams, Transfer Portal Journeys & SMU's March Madness Goals | The Five",
-          "published": "2026-11-25T00:00:10+00:00",
-          "views": 148,
-          "dur": "32:35"
-        },
-        {
-          "id": "rQnS_4Gpv98",
-          "title": "SMU's Wake Forest Fallout, Notre Dame Showdown & Volleyball's Historic Rise | The 214",
-          "published": "2026-11-19T00:00:06+00:00",
-          "dur": "20:56",
-          "views": 155
-        },
-        {
-          "id": "FBhZkBqWbu4",
-          "title": "Jermaine O'Neal Jr. & Jaden Toombs: Brothers Before SMU | The Five",
-          "published": "2026-11-13T17:00:10+00:00",
-          "dur": "22:52",
-          "views": 86
-        },
-        {
-          "id": "3psTH9Ey25c",
-          "title": "SMU's ACC Title Hopes Are ALIVE | Wake Forest Preview | Grant Chen Exclusive | The 214",
-          "published": "2026-11-12T00:00:09+00:00",
-          "dur": "42:18",
-          "views": 92
-        },
-        {
-          "id": "RU9nBkdqdjA",
-          "title": "SMU Basketball 2026–27 Preview: What Makes These Mustang Hoopers Different | The Five",
-          "published": "2026-11-05T22:00:09+00:00",
-          "dur": "21:51"
-        },
-        {
-          "id": "gw9zxZwvGKs",
-          "title": "SMU vs Virginia Tech Preview, Soccer & Volleyball DOMINATE, Plus Special Guests! | The 214",
-          "published": "2026-11-05T00:00:08+00:00",
-          "dur": "40:35"
-        },
-        {
-          "id": "1cN9e7AfNT0",
-          "title": "Rowan Brumbaugh, Nic Codie & Teammates Preview SMU Basketball's New Era | The Five",
-          "published": "2026-10-29T21:00:09+00:00",
-          "dur": "26:32"
-        },
-        {
-          "id": "eJqRojHGMjA",
-          "title": "Kevin Jennings Makes History | Derrick McFall and Daylon Singleton Exclusive Interview | The 214",
-          "published": "2026-10-27T23:00:11+00:00",
-          "dur": "36:40"
-        },
-        {
-          "id": "B5x3wNKhwpk",
-          "title": "LeBron, Jordan, and Unfiltered SMU Basketball Team Talk | The Five",
-          "published": "2026-10-22T21:00:08+00:00",
-          "dur": "16:21"
-        },
-        {
-          "id": "t_pP1ev5xJs",
-          "title": "Talent Isn't Enough to Make This Team | Nostalgia Episode 4",
-          "published": "2026-10-20T23:00:10+00:00",
-          "dur": "18:10"
-        }
-      ]
+     "id": "n6hrPe-QoLs",
+     "title": "The Virginia Mini-Movie | SMU Football",
+     "published": "2026-10-19T23:45:06+00:00",
+     "views": 2862,
+     "dur": "14:09"
     },
     {
-      "key": "on-the-pony-express",
-      "name": "On The Pony Express",
-      "url": "https://www.youtube.com/@smumustangson3",
-      "videos": [
-        {
-          "id": "vvvV2g2BxXM",
-          "title": "The Mustang Mood: Stanford Postgame Reaction",
-          "published": "2026-11-29T15:30:13+00:00",
-          "views": 365,
-          "dur": "22:44"
-        },
-        {
-          "id": "AiuLLrpGQ_c",
-          "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
-          "published": "2026-11-27T19:40:19+00:00",
-          "views": 1348,
-          "dur": "46:38"
-        },
-        {
-          "id": "54Lolfq0ctY",
-          "title": "Kevin Jennings, Ahmaad Moses talk SMU loss to Stanford",
-          "published": "2026-11-29T00:36:38+00:00",
-          "views": 437,
-          "dur": "2:38"
-        },
-        {
-          "id": "V1jPjFwrMEA",
-          "title": "Rhett Lashlee addresses SMU's blown lead to Stanford, 3rd straight loss to end 2026 season",
-          "published": "2026-11-29T00:21:40+00:00",
-          "views": 1373,
-          "dur": "6:18"
-        },
-        {
-          "id": "3tA8vL2vh0Q",
-          "title": "Latest SMU recruiting buzz | Previewing upcoming transfer portal window",
-          "published": "2026-11-28T19:00:30+00:00",
-          "views": 542,
-          "dur": "18:48"
-        },
-        {
-          "id": "fuYOuvev1YI",
-          "title": "SMU looking to snap two-game skid | Why Stanford is a tricky matchup for SMU",
-          "published": "2026-11-28T13:30:28+00:00",
-          "views": 178,
-          "dur": "16:25"
-        },
-        {
-          "id": "AHTwqELJ9iY",
-          "title": "SMU - Stanford predictions | Mustangs keys to victory",
-          "published": "2026-11-28T11:59:46+00:00",
-          "views": 199,
-          "dur": "13:22"
-        },
-        {
-          "id": "356IWK15bTY",
-          "title": "Breaking down new SMU OL commit Jack Schein | SMU Football Recruiting News",
-          "published": "2026-11-27T19:35:34+00:00",
-          "views": 168,
-          "dur": "6:07",
-          "nomax": true
-        },
-        {
-          "id": "KJ8Z2uC9Z18",
-          "title": "SMU at Stanford game preview, predictions for Week 13 | Must-win for Rhett Lashlee?",
-          "published": "2026-11-26T06:00:27+00:00",
-          "views": 560,
-          "dur": "1:13:30"
-        },
-        {
-          "id": "3ByQY1P8exU",
-          "title": "Walking 'Strong with Bill Armstrong: SMU's loss to Notre Dame, 'Walking Sonny Dykes' out the door",
-          "published": "2026-11-25T22:53:15+00:00",
-          "views": 1511,
-          "dur": "30:11"
-        },
-        {
-          "id": "jRKcvRaWpHw",
-          "title": "Rhett Lashlee assesses SMU play at Notre Dame, previews Stanford and talks injury report",
-          "published": "2026-11-25T00:00:10+00:00",
-          "views": 585,
-          "dur": "8:01"
-        },
-        {
-          "id": "-Eoyo_JFAZo",
-          "title": "Kevin Jennings talks SMU loss at Notre Dame, preparing for Stanford game after injury",
-          "published": "2026-11-24T22:49:31+00:00",
-          "dur": "2:21",
-          "views": 176
-        }
-      ]
+     "id": "uArmMAjtgLI",
+     "title": "The Boston College Mini-Movie | SMU Football",
+     "published": "2026-10-05T23:50:08+00:00",
+     "views": 2012,
+     "dur": "9:35"
     },
     {
-      "key": "locked-on-smu",
-      "name": "Locked On SMU",
-      "url": "https://www.youtube.com/@LockedOnSMU",
-      "videos": [
-        {
-          "id": "6C8sBVrhfXE",
-          "title": "COLLAPSE: SMU Mustangs BLOW Late Lead to Stanford, Finish DISAPPOINTING Season at 7-5",
-          "published": "2026-11-29T19:30:10+00:00",
-          "views": 509,
-          "dur": "20:31"
-        },
-        {
-          "id": "180HC2Zh7dk",
-          "title": "SMU Must CONTAIN Stanford's Number One Option Micah Ford | Can they Start Fast?",
-          "published": "2026-11-27T19:00:10+00:00",
-          "views": 223,
-          "dur": "29:13"
-        },
-        {
-          "id": "TJycGZlHScU",
-          "title": "FINISH: Notre Dame LOSS Leaves SMU FACING TOUGH TRUTHS—Can Mustangs Finish STRONG?",
-          "published": "2026-11-25T15:00:06+00:00",
-          "views": 377,
-          "dur": "34:47"
-        },
-        {
-          "id": "zC9COACVreU",
-          "title": "CHANGE: Should SMU BENCH Kevin Jennings for Ty Hawkins In Final Two Games?",
-          "published": "2026-11-24T14:00:07+00:00",
-          "views": 384,
-          "dur": "27:57"
-        },
-        {
-          "id": "fTdP8r_otSw",
-          "title": "EXECUTION: Kevin Jennings's, SMU's SQUANDERED Red Zone Chances Against Notre Dame DOOM The Mustangs",
-          "published": "2026-11-23T14:00:08+00:00",
-          "views": 473,
-          "dur": "29:41"
-        },
-        {
-          "id": "43fJ6JFP9k4",
-          "title": "Will Kevin Jennings DELIVER for SMU Against Heavily Favored Notre Dame and Can Team Help Him?",
-          "published": "2026-11-20T17:00:07+00:00",
-          "views": 476,
-          "dur": "31:19"
-        },
-        {
-          "id": "J0MR1p_TLx0",
-          "title": "Is There a PATH for SMU to Upset Notre Dame? Experts Talk Matchups and PREDICTIONS For Mustangs",
-          "published": "2026-11-19T17:00:07+00:00",
-          "views": 1413,
-          "dur": "33:43"
-        },
-        {
-          "id": "TZe_YGSgd1w",
-          "title": "PRESSURE: Can SMU and Kevin Jennings OVERCOME Road Struggles to Challenge Notre Dame This Weekend?",
-          "published": "2026-11-18T16:00:06+00:00",
-          "views": 450,
-          "dur": "30:06"
-        },
-        {
-          "id": "5rubqiFcsB0",
-          "title": "PROBLEM: Is It Time to QUESTION Rhett Lashlee's Coordinator Hires? The Numbers Say IT MIGHT",
-          "published": "2026-11-17T14:00:06+00:00",
-          "views": 572,
-          "dur": "30:36"
-        },
-        {
-          "id": "wg9ivJ7pwDI",
-          "title": "SMU and Kevin Jennings Get DOMINATED By Wake Forest, Does Rhett Lashlee Have a Jake Dickert Problem?",
-          "published": "2026-11-16T14:00:10+00:00",
-          "dur": "31:52",
-          "views": 1436
-        },
-        {
-          "id": "IcmAbeKH2nU",
-          "title": "HUMILIATED: SMU and Kevin Jennings Suffer CRUSHING Defeat to Wake Forest in EMBARRASSING Fashion",
-          "published": "2026-11-14T21:02:56+00:00",
-          "dur": "20:23",
-          "views": 2818
-        },
-        {
-          "id": "t-r1tbHc3fw",
-          "title": "Is Kevin Jennings SMU's Greatest QB?—Why His Legacy SETS a New Standard Ahead of Wake Forest Tilt?",
-          "published": "2026-11-13T16:00:06+00:00",
-          "dur": "28:49",
-          "views": 370
-        }
-      ]
+     "id": "6Ccxu_bdZSk",
+     "title": "The Missouri State Mini-Movie | SMU Football",
+     "published": "2026-09-28T23:55:53+00:00",
+     "views": 2156,
+     "dur": "10:11"
     },
     {
-      "key": "mustang-mood",
-      "name": "The Mustang Mood",
-      "url": "https://www.youtube.com/@TheMustangMood",
-      "videos": [
-        {
-          "id": "ipOxjUIFF8E",
-          "title": "SMU Football: Stanford Postgame Reaction",
-          "published": "2026-11-29T01:20:37+00:00",
-          "views": 442,
-          "dur": "22:44"
-        },
-        {
-          "id": "vLSb9xOCOLk",
-          "title": "SMU Football: Notre Dame Recap & The Road Ahead",
-          "published": "2026-11-23T12:00:09+00:00",
-          "views": 72,
-          "dur": "37:58"
-        },
-        {
-          "id": "NiXLaltL6b8",
-          "title": "SMU vs. Notre Dame Preview: Can the Mustangs Bounce Back in South Bend?",
-          "published": "2026-11-20T14:18:15+00:00",
-          "views": 65,
-          "dur": "22:57"
-        },
-        {
-          "id": "Idu0cPVthY4",
-          "title": "SMU Gets Blown Out by Wake Forest 49-7 | Notre Dame Game Up Next",
-          "published": "2026-11-15T12:00:18+00:00",
-          "views": 220,
-          "dur": "16:36"
-        },
-        {
-          "id": "2ji9X4lHkYc",
-          "title": "SMU vs Wake Forest Preview: an ACC Showdown",
-          "published": "2026-11-12T13:59:06+00:00",
-          "views": 61,
-          "dur": "26:37"
-        },
-        {
-          "id": "mbsnelZEcOg",
-          "title": "SMU Volleyball vs. Louisville: Can the Mustangs Take Down the No. 3 Cardinals?",
-          "published": "2026-11-11T13:26:45+00:00",
-          "views": 93,
-          "dur": "23:57"
-        },
-        {
-          "id": "-_sPsY-0eJw",
-          "title": "SMU Dominates Virginia Tech 51-28! Kevin Jennings Shines",
-          "published": "2026-11-08T14:22:32+00:00",
-          "views": 88,
-          "dur": "19:17"
-        },
-        {
-          "id": "tAc9WHjDrKo",
-          "title": "SMU vs. Virginia Tech Preview: Can the Mustangs Bounce Back at Home?",
-          "published": "2026-11-05T12:54:24+00:00",
-          "views": 79,
-          "dur": "24:38"
-        },
-        {
-          "id": "IFIJVH53cdQ",
-          "title": "SMU Basketball Season Preview: Can the Mustangs Make the NCAA Tournament?",
-          "published": "2026-11-02T14:17:10+00:00",
-          "views": 54,
-          "dur": "13:38"
-        },
-        {
-          "id": "boM9J6icbX4",
-          "title": "SMU Drops a Late Lead Against Syracuse | Mustangs Fall to 6-2",
-          "published": "2026-10-31T21:30:40+00:00",
-          "views": 862,
-          "dur": "28:28"
-        },
-        {
-          "id": "2CWnmwtnQFQ",
-          "title": "SMU vs Syracuse Preview: Can the Mustangs Keep Rolling in the ACC?",
-          "published": "2026-10-30T11:00:08+00:00",
-          "views": 65,
-          "dur": "31:37"
-        },
-        {
-          "id": "D-mioKSvwEw",
-          "title": "SMU vs. Cal Postgame: Mustangs Dominate 2nd Half in 59-20 Win!",
-          "published": "2026-10-25T11:00:08+00:00",
-          "views": 179,
-          "dur": "23:01"
-        }
-      ]
+     "id": "Ry_Z_n8biCU",
+     "title": "The UC Davis Mini-Movie | SMU Football",
+     "published": "2026-09-14T23:55:51+00:00",
+     "views": 3801,
+     "dur": "10:30"
     },
     {
-      "key": "all-access-am",
-      "name": "All-Access AM",
-      "url": "https://www.youtube.com/@All-AccessAM",
-      "broad": true,
-      "videos": [
-        {
-          "id": "8ltqO4NDHvA",
-          "title": "Clemson at Duke Spotlight | SMU's opportunity at Notre Dame | College Football Playoff Reaction",
-          "published": "2026-11-19T03:25:53+00:00",
-          "views": 71,
-          "dur": "38:01"
-        },
-        {
-          "id": "2Yt_riWxyU4",
-          "title": "Darian Mensah Bowl for Miami vs. Duke | SMU hosts Wake Forest in CFP battle | Week 11 ACC Preview",
-          "published": "2026-11-13T03:09:46+00:00",
-          "views": 184,
-          "dur": "39:51"
-        },
-        {
-          "id": "cIhO2sWLMCE",
-          "title": "No. 1 Miami on Upset Alert at UNC? | New SMU look | Week 9 College Football ACC Game Previews, Picks",
-          "published": "2026-10-30T02:09:05+00:00",
-          "views": 179,
-          "dur": "32:50"
-        },
-        {
-          "id": "QIQnnJdWmA4",
-          "title": "FSU at Miami Spotlight, Wake Forest at Cal Preview, Virginia at SMU Storylines | ACC Week 7",
-          "published": "2026-10-15T02:03:25+00:00",
-          "dur": "35:35"
-        }
-      ]
+     "id": "d5NzYNQRgPE",
+     "title": "The Florida State Mini-Movie | SMU Football",
+     "published": "2026-09-10T00:51:17+00:00",
+     "views": 15589,
+     "dur": "19:34"
     },
     {
-      "key": "pony-up-productions",
-      "name": "Pony Up Productions",
-      "url": "https://www.youtube.com/@PonyUpProductions",
-      "videos": [
-        {
-          "id": "Rt4QqILdTO0",
-          "title": "Pony Up Productions Ep. 23: SMU vs. Notre Dame preview, Men's Soccer Championship path and more",
-          "published": "2026-11-20T10:46:23+00:00",
-          "views": 29,
-          "dur": "48:30"
-        },
-        {
-          "id": "C0_t6BL1D6o",
-          "title": "Pony Up Productions Ep. 22: SMU vs. Wake Forest Recap",
-          "published": "2026-11-17T06:43:43+00:00",
-          "views": 86,
-          "dur": "31:16"
-        },
-        {
-          "id": "9KGVJoZrLHU",
-          "title": "Pony Up Productions Ep. 21: SMU vs Wake Forest Preview, ACC Pick'Em",
-          "published": "2026-11-12T23:48:04+00:00",
-          "views": 47,
-          "dur": "45:26"
-        },
-        {
-          "id": "PY5_mPP3eC8",
-          "title": "Pony Up Productions Ep. 20: SMU vs. VT recap, Week 10 CFB analysis and more",
-          "published": "2026-11-09T16:53:24+00:00",
-          "views": 46,
-          "dur": "35:11"
-        },
-        {
-          "id": "Wv8bvkIVj10",
-          "title": "SMU vs. Virginia Tech",
-          "published": "2026-11-07T16:24:36+00:00",
-          "views": 107,
-          "dur": "3:25:06",
-          "nomax": true
-        },
-        {
-          "id": "ZNVTCJmqhyA",
-          "title": "Pony Up Productions Ep. 19: SMU Uniform Rankings, Game Preview vs. Virginia Tech and more",
-          "published": "2026-11-05T16:17:47+00:00",
-          "views": 32,
-          "dur": "46:04"
-        },
-        {
-          "id": "ZZFInWJuDAI",
-          "title": "SMU vs Southern",
-          "published": "2026-11-03T18:01:48+00:00",
-          "views": 131,
-          "dur": "2:12:52",
-          "nomax": true
-        },
-        {
-          "id": "BlVW2Sm_6_A",
-          "title": "Pony Up Productions Ep. 18: SMU vs. Syracuse Recap, Path to the ACC Championship and more",
-          "published": "2026-11-02T16:21:07+00:00",
-          "views": 69,
-          "dur": "32:44"
-        },
-        {
-          "id": "339Y1WCJuEA",
-          "title": "Pony Up Productions Ep. 17: SMU vs. Syracuse Preview, October Honor Roll and more",
-          "published": "2026-10-29T22:36:32+00:00",
-          "views": 42,
-          "dur": "42:37"
-        },
-        {
-          "id": "4MTb7DQmxgs",
-          "title": "Pony Up Productions Ep. 16: SMU vs. Cal Recap, Men’s Soccer and Volleyball dominate",
-          "published": "2026-10-26T15:39:29+00:00",
-          "views": 35,
-          "dur": "27:37"
-        },
-        {
-          "id": "FuD_nktt8xw",
-          "title": "Pony Up Productions Ep. 15: SMU vs. Cal Preview, Week 8 Pick’em and more",
-          "published": "2026-10-22T15:19:45+00:00",
-          "dur": "33:41",
-          "views": 66
-        },
-        {
-          "id": "k2okH-pzOtI",
-          "title": "Pony Up Productions Ep. 14: SMU vs. UVA + CFB Recap and more",
-          "published": "2026-10-20T14:37:52+00:00",
-          "dur": "31:06",
-          "views": 47
-        }
-      ]
+     "id": "8GSDjGx6S88",
+     "title": "UNTOLD: Aakil Washington & Jarvis Lee Jr - Episode 4 | SMU Football",
+     "published": "2026-08-25T00:19:30+00:00",
+     "views": 1639,
+     "dur": "28:28"
     },
     {
-      "key": "acc-digital-network",
-      "name": "ACC Digital Network",
-      "url": "https://www.youtube.com/@ACCDigitalNetwork",
-      "broad": true,
-      "videos": [
-        {
-          "id": "RnHkMn6kQXk",
-          "title": "Virginia vs. SMU Condensed Game | 2026-27 ACC Women’s Basketball",
-          "published": "2026-11-30T01:26:22+00:00",
-          "views": 1155,
-          "dur": "11:50"
-        },
-        {
-          "id": "InbPDuFJ0IU",
-          "title": "Virginia vs. SMU Game Highlights | 2026-27 ACC Women’s Basketball",
-          "published": "2026-11-30T01:24:10+00:00",
-          "views": 636,
-          "dur": "9:05"
-        },
-        {
-          "id": "hLbgJNQRMbY",
-          "title": "Stanford QB Davis Warren Highlights vs. SMU",
-          "published": "2026-11-29T00:57:22+00:00",
-          "dur": "2:36",
-          "views": 35
-        },
-        {
-          "id": "bOLtsxa6MM0",
-          "title": "SMU QB Kevin Jennings Highlights vs. Stanford",
-          "published": "2026-11-29T00:55:16+00:00",
-          "dur": "2:31",
-          "views": 20
-        },
-        {
-          "id": "C2slPmRwGyU",
-          "title": "SMU vs. Stanford Condensed Game | 2026 ACC Football",
-          "published": "2026-11-29T00:45:01+00:00",
-          "dur": "24:59",
-          "views": 52
-        },
-        {
-          "id": "90E7_5MOc4A",
-          "title": "SMU vs. Stanford Game Highlights | 2026 ACC Football",
-          "published": "2026-11-29T00:26:24+00:00",
-          "views": 17
-        },
-        {
-          "id": "4chvqnbsFzA",
-          "title": "LSU vs. SMU Game Highlights | 2026-27 ACC Men's Basketball",
-          "published": "2026-11-27T03:16:21+00:00",
-          "dur": "3:06",
-          "views": 3859
-        },
-        {
-          "id": "IG7YjNlRKKI",
-          "title": "Utah State vs. SMU Game Highlights | 2026-27 ACC Men's Basketball",
-          "published": "2026-11-26T03:02:54+00:00",
-          "dur": "2:48",
-          "views": 877
-        },
-        {
-          "id": "gRw69KQk-Mg",
-          "title": "Grand Canyon vs. SMU Full Game Replay | 2026-27 ACC Women's Basketball",
-          "published": "2026-11-24T17:00:31+00:00",
-          "dur": "1:19:12",
-          "views": 828
-        },
-        {
-          "id": "KKHjXzLU1Zo",
-          "title": "South Alabama vs. SMU Full Game Replay | 2026-27 ACC Men’s Basketball",
-          "published": "2026-11-22T17:00:36+00:00",
-          "dur": "59:36",
-          "views": 318
-        },
-        {
-          "id": "wS1um04Xgm0",
-          "title": "SMU vs. Notre Dame Game Highlights | 2026 ACC Football",
-          "published": "2026-11-22T04:13:09+00:00",
-          "dur": "2:57",
-          "views": 98
-        },
-        {
-          "id": "hjvtksmmoHc",
-          "title": "Grand Canyon vs. SMU Condensed Game | 2026-27 ACC Women's Basketball",
-          "published": "2026-11-22T01:36:16+00:00",
-          "dur": "10:37",
-          "views": 76
-        }
-      ]
+     "id": "hm7glDX8m9Q",
+     "title": "UNTOLD: Jordyn Adams - Episode 3 | SMU Football",
+     "published": "2026-08-18T00:00:06+00:00",
+     "views": 3970,
+     "dur": "34:46"
     },
     {
-      "key": "locked-on-acc",
-      "name": "Locked On ACC",
-      "url": "https://www.youtube.com/@LockedOnACC",
-      "broad": true,
-      "videos": [
-        {
-          "id": "1LlnMaR_kD4",
-          "title": "WEEK 10 ACC RECAP: Miami Comes Up Short in South Bend, SMU Offense EXPLODES vs. Virginia Tech",
-          "published": "2026-11-10T00:00:09+00:00",
-          "dur": "32:33",
-          "views": 1586
-        },
-        {
-          "id": "qa99l4IcFfQ",
-          "title": "ACC WEEK 10 PREVIEW: SMU & Virginia Tech CLASH as Miami TRAVELS to Notre Dame for MONSTER SHOWDOWN",
-          "published": "2026-11-06T00:00:10+00:00",
-          "dur": "33:25",
-          "views": 3064
-        },
-        {
-          "id": "2WjiqbydpwI",
-          "title": "WEEK 8 ACC PREVIEW: Miami Hurricanes Look to DOMINATE Pitt, SMU-Cal, GT-BC, UNC-Cuse",
-          "published": "2026-10-23T15:15:09+00:00",
-          "dur": "29:24"
-        },
-        {
-          "id": "j5GxNVB6dog",
-          "title": "MIDSEASON TIERS: Miami, Wake Forest, SMU CLIMB ACC Football Rankings as Clemson, Louisville FALL",
-          "published": "2026-10-21T02:00:10+00:00",
-          "dur": "33:53"
-        }
-      ]
+     "id": "QyNyJTuz_sA",
+     "title": "UNTOLD: Brandon Booker & La'Modrick Spencer - Episode 2 | SMU Football",
+     "published": "2026-08-11T00:39:38+00:00",
+     "views": 3394,
+     "dur": "21:39"
     },
     {
-      "key": "wfaa",
-      "name": "WFAA",
-      "url": "https://www.youtube.com/@Wfaa8",
-      "broad": true,
-      "videos": [
-        {
-          "id": "c5ak-NnMNHc",
-          "title": "SMU Men's Basketball Starts 3-0 🔥 Coach Andy Enfield Joins | Ultimate Dallas Sports Show",
-          "published": "2026-11-11T19:00:26+00:00",
-          "dur": "16:03",
-          "nomax": true
-        },
-        {
-          "id": "ODYynUVm5-U",
-          "title": "Former SMU coach June Jones dies at 73",
-          "published": "2026-10-30T04:27:10+00:00",
-          "nomax": true
-        }
-      ]
+     "id": "sKntLM77nJE",
+     "title": "UNTOLD: Brandon Miyazono & Yamir Knight - Episode 1 | SMU Football",
+     "published": "2026-08-03T23:08:26+00:00",
+     "views": 3179,
+     "dur": "13:53"
     },
     {
-      "key": "fox4",
-      "name": "FOX 4 Dallas-Fort Worth",
-      "url": "https://www.youtube.com/@fox4news",
-      "broad": true,
-      "videos": [
-        {
-          "id": "Occ81EzTcVE",
-          "title": "Ranked SMU Mustangs gear up for ACC homecoming game",
-          "published": "2026-11-12T17:02:03+00:00",
-          "dur": "3:31"
-        }
-      ]
-    },
-    {
-      "key": "nbcdfw",
-      "name": "NBC DFW",
-      "url": "https://www.youtube.com/@nbcdfw",
-      "broad": true,
-      "videos": []
-    },
-    {
-      "key": "cbstexas",
-      "name": "CBS Texas",
-      "url": "https://www.youtube.com/@CBSTexas",
-      "broad": true,
-      "videos": []
-    },
-    {
-      "key": "dallasnews",
-      "name": "The Dallas Morning News",
-      "url": "https://www.youtube.com/@dallasnews",
-      "broad": true,
-      "videos": []
-    },
-    {
-      "key": "1053thefan",
-      "name": "105.3 The Fan",
-      "url": "https://www.youtube.com/@1053TheFan",
-      "broad": true,
-      "videos": []
+     "id": "2p2wYUVLATc",
+     "title": "Every 2025 Mini-Movie | SMU Football",
+     "published": "2026-02-04T01:12:00+00:00",
+     "views": 3224,
+     "dur": "1:21:59"
     }
-  ],
-  "new": [
+   ]
+  },
+  {
+   "key": "mustang-studios",
+   "name": "Mustang Studios",
+   "url": "https://www.youtube.com/@MustangStudiosCo",
+   "videos": [
     {
-      "key": "smu-mustangs",
-      "id": "CDbTHL9QeKY"
+     "id": "hL67uUSLRE0",
+     "title": "SMU's Notre Dame Fallout, Stanford Preview & Basketball's Biggest Test | The 214",
+     "published": "2026-11-27T17:00:09+00:00",
+     "views": 69,
+     "dur": "22:07"
     },
     {
-      "key": "smu-mustangs",
-      "id": "YAM-cOc97bk"
+     "id": "YvdVvQBrDEg",
+     "title": "Oziyah Sellers on Chasing Steph Curry, His Sweet 16 Run & Choosing SMU | The Five",
+     "published": "2026-11-25T22:00:06+00:00",
+     "views": 83,
+     "dur": "17:19"
     },
     {
-      "key": "acc-digital-network",
-      "id": "RnHkMn6kQXk"
+     "id": "CfpqHRxrv2U",
+     "title": "NBA Dreams, Transfer Portal Journeys & SMU's March Madness Goals | The Five",
+     "published": "2026-11-25T00:00:10+00:00",
+     "views": 148,
+     "dur": "32:35"
     },
     {
-      "key": "acc-digital-network",
-      "id": "InbPDuFJ0IU"
+     "id": "rQnS_4Gpv98",
+     "title": "SMU's Wake Forest Fallout, Notre Dame Showdown & Volleyball's Historic Rise | The 214",
+     "published": "2026-11-19T00:00:06+00:00",
+     "dur": "20:56",
+     "views": 155
     },
     {
-      "key": "locked-on-smu",
-      "id": "6C8sBVrhfXE"
+     "id": "FBhZkBqWbu4",
+     "title": "Jermaine O'Neal Jr. & Jaden Toombs: Brothers Before SMU | The Five",
+     "published": "2026-11-13T17:00:10+00:00",
+     "dur": "22:52",
+     "views": 86
     },
     {
-      "key": "smu-mustangs",
-      "id": "PzX459oiJv0"
+     "id": "3psTH9Ey25c",
+     "title": "SMU's ACC Title Hopes Are ALIVE | Wake Forest Preview | Grant Chen Exclusive | The 214",
+     "published": "2026-11-12T00:00:09+00:00",
+     "dur": "42:18",
+     "views": 92
     },
     {
-      "key": "on-the-pony-express",
-      "id": "vvvV2g2BxXM"
+     "id": "RU9nBkdqdjA",
+     "title": "SMU Basketball 2026–27 Preview: What Makes These Mustang Hoopers Different | The Five",
+     "published": "2026-11-05T22:00:09+00:00",
+     "dur": "21:51"
     },
     {
-      "key": "smu-mustangs",
-      "id": "1HEn2TEnRqk"
+     "id": "gw9zxZwvGKs",
+     "title": "SMU vs Virginia Tech Preview, Soccer & Volleyball DOMINATE, Plus Special Guests! | The 214",
+     "published": "2026-11-05T00:00:08+00:00",
+     "dur": "40:35"
     },
     {
-      "key": "smu-mustangs",
-      "id": "_ZewBfgJrPM"
+     "id": "1cN9e7AfNT0",
+     "title": "Rowan Brumbaugh, Nic Codie & Teammates Preview SMU Basketball's New Era | The Five",
+     "published": "2026-10-29T21:00:09+00:00",
+     "dur": "26:32"
     },
     {
-      "key": "mustang-mood",
-      "id": "ipOxjUIFF8E"
+     "id": "eJqRojHGMjA",
+     "title": "Kevin Jennings Makes History | Derrick McFall and Daylon Singleton Exclusive Interview | The 214",
+     "published": "2026-10-27T23:00:11+00:00",
+     "dur": "36:40"
     },
     {
-      "key": "acc-digital-network",
-      "id": "hLbgJNQRMbY"
+     "id": "B5x3wNKhwpk",
+     "title": "LeBron, Jordan, and Unfiltered SMU Basketball Team Talk | The Five",
+     "published": "2026-10-22T21:00:08+00:00",
+     "dur": "16:21"
     },
     {
-      "key": "acc-digital-network",
-      "id": "bOLtsxa6MM0"
+     "id": "t_pP1ev5xJs",
+     "title": "Talent Isn't Enough to Make This Team | Nostalgia Episode 4",
+     "published": "2026-10-20T23:00:10+00:00",
+     "dur": "18:10"
     }
-  ]
+   ]
+  },
+  {
+   "key": "on-the-pony-express",
+   "name": "On The Pony Express",
+   "url": "https://www.youtube.com/@smumustangson3",
+   "videos": [
+    {
+     "id": "APMu8IeDwUI",
+     "title": "Pivotal offseason for Rhett Lashlee after rough loss for SMU at Stanford",
+     "published": "2026-11-30T17:30:34+00:00",
+     "views": 66,
+     "dur": "14:05"
+    },
+    {
+     "id": "OCGFrtVdOTM",
+     "title": "Reacting to Ty Hawkins one-game suspension | Key questions facing SMU defense heading into 2027",
+     "published": "2026-11-30T16:00:04+00:00",
+     "views": 157,
+     "dur": "17:03"
+    },
+    {
+     "id": "oyC2PHk8ZHs",
+     "title": "Missed opportunities prove costly for SMU against Stanford | OL, WR face questions heading into 2027",
+     "published": "2026-11-30T14:00:29+00:00",
+     "views": 80,
+     "dur": "12:48"
+    },
+    {
+     "id": "vvvV2g2BxXM",
+     "title": "The Mustang Mood: Stanford Postgame Reaction",
+     "published": "2026-11-29T15:30:13+00:00",
+     "views": 383,
+     "dur": "22:44"
+    },
+    {
+     "id": "AiuLLrpGQ_c",
+     "title": "REACTION: SMU at Stanford postgame show, takeaways from regular season finale | After 'Stangs Show",
+     "published": "2026-11-27T19:40:19+00:00",
+     "views": 1369,
+     "dur": "46:38"
+    },
+    {
+     "id": "54Lolfq0ctY",
+     "title": "Kevin Jennings, Ahmaad Moses talk SMU loss to Stanford",
+     "published": "2026-11-29T00:36:38+00:00",
+     "views": 438,
+     "dur": "2:38"
+    },
+    {
+     "id": "V1jPjFwrMEA",
+     "title": "Rhett Lashlee addresses SMU's blown lead to Stanford, 3rd straight loss to end 2026 season",
+     "published": "2026-11-29T00:21:40+00:00",
+     "views": 1410,
+     "dur": "6:18"
+    },
+    {
+     "id": "3tA8vL2vh0Q",
+     "title": "Latest SMU recruiting buzz | Previewing upcoming transfer portal window",
+     "published": "2026-11-28T19:00:30+00:00",
+     "views": 565,
+     "dur": "18:48"
+    },
+    {
+     "id": "fuYOuvev1YI",
+     "title": "SMU looking to snap two-game skid | Why Stanford is a tricky matchup for SMU",
+     "published": "2026-11-28T13:30:28+00:00",
+     "views": 180,
+     "dur": "16:25"
+    },
+    {
+     "id": "AHTwqELJ9iY",
+     "title": "SMU - Stanford predictions | Mustangs keys to victory",
+     "published": "2026-11-28T11:59:46+00:00",
+     "views": 201,
+     "dur": "13:22"
+    },
+    {
+     "id": "356IWK15bTY",
+     "title": "Breaking down new SMU OL commit Jack Schein | SMU Football Recruiting News",
+     "published": "2026-11-27T19:35:34+00:00",
+     "views": 169,
+     "dur": "6:07",
+     "nomax": true
+    },
+    {
+     "id": "KJ8Z2uC9Z18",
+     "title": "SMU at Stanford game preview, predictions for Week 13 | Must-win for Rhett Lashlee?",
+     "published": "2026-11-26T06:00:27+00:00",
+     "views": 560,
+     "dur": "1:13:30"
+    }
+   ]
+  },
+  {
+   "key": "locked-on-smu",
+   "name": "Locked On SMU",
+   "url": "https://www.youtube.com/@LockedOnSMU",
+   "videos": [
+    {
+     "id": "qfN3vwzea0k",
+     "title": "SMU Looks EXPOSED as Late Game Struggles PLAUGE Mustangs All Season | Did SMU Need This Loss?",
+     "published": "2026-11-30T14:00:06+00:00",
+     "views": 211,
+     "dur": "27:44"
+    },
+    {
+     "id": "6C8sBVrhfXE",
+     "title": "COLLAPSE: SMU Mustangs BLOW Late Lead to Stanford, Finish DISAPPOINTING Season at 7-5",
+     "published": "2026-11-29T19:30:10+00:00",
+     "views": 567,
+     "dur": "20:31"
+    },
+    {
+     "id": "180HC2Zh7dk",
+     "title": "SMU Must CONTAIN Stanford's Number One Option Micah Ford | Can they Start Fast?",
+     "published": "2026-11-27T19:00:10+00:00",
+     "views": 224,
+     "dur": "29:13"
+    },
+    {
+     "id": "TJycGZlHScU",
+     "title": "FINISH: Notre Dame LOSS Leaves SMU FACING TOUGH TRUTHS—Can Mustangs Finish STRONG?",
+     "published": "2026-11-25T15:00:06+00:00",
+     "views": 380,
+     "dur": "34:47"
+    },
+    {
+     "id": "zC9COACVreU",
+     "title": "CHANGE: Should SMU BENCH Kevin Jennings for Ty Hawkins In Final Two Games?",
+     "published": "2026-11-24T14:00:07+00:00",
+     "views": 384,
+     "dur": "27:57"
+    },
+    {
+     "id": "fTdP8r_otSw",
+     "title": "EXECUTION: Kevin Jennings's, SMU's SQUANDERED Red Zone Chances Against Notre Dame DOOM The Mustangs",
+     "published": "2026-11-23T14:00:08+00:00",
+     "views": 473,
+     "dur": "29:41"
+    },
+    {
+     "id": "43fJ6JFP9k4",
+     "title": "Will Kevin Jennings DELIVER for SMU Against Heavily Favored Notre Dame and Can Team Help Him?",
+     "published": "2026-11-20T17:00:07+00:00",
+     "views": 476,
+     "dur": "31:19"
+    },
+    {
+     "id": "J0MR1p_TLx0",
+     "title": "Is There a PATH for SMU to Upset Notre Dame? Experts Talk Matchups and PREDICTIONS For Mustangs",
+     "published": "2026-11-19T17:00:07+00:00",
+     "views": 1413,
+     "dur": "33:43"
+    },
+    {
+     "id": "TZe_YGSgd1w",
+     "title": "PRESSURE: Can SMU and Kevin Jennings OVERCOME Road Struggles to Challenge Notre Dame This Weekend?",
+     "published": "2026-11-18T16:00:06+00:00",
+     "views": 450,
+     "dur": "30:06"
+    },
+    {
+     "id": "5rubqiFcsB0",
+     "title": "PROBLEM: Is It Time to QUESTION Rhett Lashlee's Coordinator Hires? The Numbers Say IT MIGHT",
+     "published": "2026-11-17T14:00:06+00:00",
+     "views": 572,
+     "dur": "30:36"
+    },
+    {
+     "id": "wg9ivJ7pwDI",
+     "title": "SMU and Kevin Jennings Get DOMINATED By Wake Forest, Does Rhett Lashlee Have a Jake Dickert Problem?",
+     "published": "2026-11-16T14:00:10+00:00",
+     "dur": "31:52",
+     "views": 1436
+    },
+    {
+     "id": "IcmAbeKH2nU",
+     "title": "HUMILIATED: SMU and Kevin Jennings Suffer CRUSHING Defeat to Wake Forest in EMBARRASSING Fashion",
+     "published": "2026-11-14T21:02:56+00:00",
+     "dur": "20:23",
+     "views": 2818
+    }
+   ]
+  },
+  {
+   "key": "mustang-mood",
+   "name": "The Mustang Mood",
+   "url": "https://www.youtube.com/@TheMustangMood",
+   "videos": [
+    {
+     "id": "ipOxjUIFF8E",
+     "title": "SMU Football: Stanford Postgame Reaction",
+     "published": "2026-11-29T01:20:37+00:00",
+     "views": 449,
+     "dur": "22:44"
+    },
+    {
+     "id": "vLSb9xOCOLk",
+     "title": "SMU Football: Notre Dame Recap & The Road Ahead",
+     "published": "2026-11-23T12:00:09+00:00",
+     "views": 72,
+     "dur": "37:58"
+    },
+    {
+     "id": "NiXLaltL6b8",
+     "title": "SMU vs. Notre Dame Preview: Can the Mustangs Bounce Back in South Bend?",
+     "published": "2026-11-20T14:18:15+00:00",
+     "views": 65,
+     "dur": "22:57"
+    },
+    {
+     "id": "Idu0cPVthY4",
+     "title": "SMU Gets Blown Out by Wake Forest 49-7 | Notre Dame Game Up Next",
+     "published": "2026-11-15T12:00:18+00:00",
+     "views": 221,
+     "dur": "16:36"
+    },
+    {
+     "id": "2ji9X4lHkYc",
+     "title": "SMU vs Wake Forest Preview: an ACC Showdown",
+     "published": "2026-11-12T13:59:06+00:00",
+     "views": 61,
+     "dur": "26:37"
+    },
+    {
+     "id": "mbsnelZEcOg",
+     "title": "SMU Volleyball vs. Louisville: Can the Mustangs Take Down the No. 3 Cardinals?",
+     "published": "2026-11-11T13:26:45+00:00",
+     "views": 93,
+     "dur": "23:57"
+    },
+    {
+     "id": "-_sPsY-0eJw",
+     "title": "SMU Dominates Virginia Tech 51-28! Kevin Jennings Shines",
+     "published": "2026-11-08T14:22:32+00:00",
+     "views": 88,
+     "dur": "19:17"
+    },
+    {
+     "id": "tAc9WHjDrKo",
+     "title": "SMU vs. Virginia Tech Preview: Can the Mustangs Bounce Back at Home?",
+     "published": "2026-11-05T12:54:24+00:00",
+     "views": 79,
+     "dur": "24:38"
+    },
+    {
+     "id": "IFIJVH53cdQ",
+     "title": "SMU Basketball Season Preview: Can the Mustangs Make the NCAA Tournament?",
+     "published": "2026-11-02T14:17:10+00:00",
+     "views": 54,
+     "dur": "13:38"
+    },
+    {
+     "id": "boM9J6icbX4",
+     "title": "SMU Drops a Late Lead Against Syracuse | Mustangs Fall to 6-2",
+     "published": "2026-10-31T21:30:40+00:00",
+     "views": 862,
+     "dur": "28:28"
+    },
+    {
+     "id": "2CWnmwtnQFQ",
+     "title": "SMU vs Syracuse Preview: Can the Mustangs Keep Rolling in the ACC?",
+     "published": "2026-10-30T11:00:08+00:00",
+     "views": 65,
+     "dur": "31:37"
+    },
+    {
+     "id": "D-mioKSvwEw",
+     "title": "SMU vs. Cal Postgame: Mustangs Dominate 2nd Half in 59-20 Win!",
+     "published": "2026-10-25T11:00:08+00:00",
+     "views": 179,
+     "dur": "23:01"
+    }
+   ]
+  },
+  {
+   "key": "all-access-am",
+   "name": "All-Access AM",
+   "url": "https://www.youtube.com/@All-AccessAM",
+   "broad": true,
+   "videos": [
+    {
+     "id": "8ltqO4NDHvA",
+     "title": "Clemson at Duke Spotlight | SMU's opportunity at Notre Dame | College Football Playoff Reaction",
+     "published": "2026-11-19T03:25:53+00:00",
+     "views": 71,
+     "dur": "38:01"
+    },
+    {
+     "id": "2Yt_riWxyU4",
+     "title": "Darian Mensah Bowl for Miami vs. Duke | SMU hosts Wake Forest in CFP battle | Week 11 ACC Preview",
+     "published": "2026-11-13T03:09:46+00:00",
+     "views": 184,
+     "dur": "39:51"
+    },
+    {
+     "id": "cIhO2sWLMCE",
+     "title": "No. 1 Miami on Upset Alert at UNC? | New SMU look | Week 9 College Football ACC Game Previews, Picks",
+     "published": "2026-10-30T02:09:05+00:00",
+     "dur": "32:50",
+     "views": 179
+    },
+    {
+     "id": "QIQnnJdWmA4",
+     "title": "FSU at Miami Spotlight, Wake Forest at Cal Preview, Virginia at SMU Storylines | ACC Week 7",
+     "published": "2026-10-15T02:03:25+00:00",
+     "dur": "35:35"
+    }
+   ]
+  },
+  {
+   "key": "pony-up-productions",
+   "name": "Pony Up Productions",
+   "url": "https://www.youtube.com/@PonyUpProductions",
+   "videos": [
+    {
+     "id": "ylOAfbUykdM",
+     "title": "Pony Up Productions Ep. 24: Football Collapse, Volleyball Tourney & Basketball",
+     "published": "2026-11-30T18:18:16+00:00",
+     "views": 1,
+     "dur": "40:45"
+    },
+    {
+     "id": "Rt4QqILdTO0",
+     "title": "Pony Up Productions Ep. 23: SMU vs. Notre Dame preview, Men's Soccer Championship path and more",
+     "published": "2026-11-20T10:46:23+00:00",
+     "views": 29,
+     "dur": "48:30"
+    },
+    {
+     "id": "C0_t6BL1D6o",
+     "title": "Pony Up Productions Ep. 22: SMU vs. Wake Forest Recap",
+     "published": "2026-11-17T06:43:43+00:00",
+     "views": 86,
+     "dur": "31:16"
+    },
+    {
+     "id": "9KGVJoZrLHU",
+     "title": "Pony Up Productions Ep. 21: SMU vs Wake Forest Preview, ACC Pick'Em",
+     "published": "2026-11-12T23:48:04+00:00",
+     "views": 47,
+     "dur": "45:26"
+    },
+    {
+     "id": "PY5_mPP3eC8",
+     "title": "Pony Up Productions Ep. 20: SMU vs. VT recap, Week 10 CFB analysis and more",
+     "published": "2026-11-09T16:53:24+00:00",
+     "views": 46,
+     "dur": "35:11"
+    },
+    {
+     "id": "Wv8bvkIVj10",
+     "title": "SMU vs. Virginia Tech",
+     "published": "2026-11-07T16:24:36+00:00",
+     "views": 107,
+     "dur": "3:25:06",
+     "nomax": true
+    },
+    {
+     "id": "ZNVTCJmqhyA",
+     "title": "Pony Up Productions Ep. 19: SMU Uniform Rankings, Game Preview vs. Virginia Tech and more",
+     "published": "2026-11-05T16:17:47+00:00",
+     "views": 32,
+     "dur": "46:04"
+    },
+    {
+     "id": "ZZFInWJuDAI",
+     "title": "SMU vs Southern",
+     "published": "2026-11-03T18:01:48+00:00",
+     "views": 131,
+     "dur": "2:12:52",
+     "nomax": true
+    },
+    {
+     "id": "BlVW2Sm_6_A",
+     "title": "Pony Up Productions Ep. 18: SMU vs. Syracuse Recap, Path to the ACC Championship and more",
+     "published": "2026-11-02T16:21:07+00:00",
+     "views": 69,
+     "dur": "32:44"
+    },
+    {
+     "id": "339Y1WCJuEA",
+     "title": "Pony Up Productions Ep. 17: SMU vs. Syracuse Preview, October Honor Roll and more",
+     "published": "2026-10-29T22:36:32+00:00",
+     "views": 42,
+     "dur": "42:37"
+    },
+    {
+     "id": "4MTb7DQmxgs",
+     "title": "Pony Up Productions Ep. 16: SMU vs. Cal Recap, Men’s Soccer and Volleyball dominate",
+     "published": "2026-10-26T15:39:29+00:00",
+     "views": 35,
+     "dur": "27:37"
+    },
+    {
+     "id": "FuD_nktt8xw",
+     "title": "Pony Up Productions Ep. 15: SMU vs. Cal Preview, Week 8 Pick’em and more",
+     "published": "2026-10-22T15:19:45+00:00",
+     "dur": "33:41",
+     "views": 66
+    }
+   ]
+  },
+  {
+   "key": "acc-digital-network",
+   "name": "ACC Digital Network",
+   "url": "https://www.youtube.com/@ACCDigitalNetwork",
+   "broad": true,
+   "videos": [
+    {
+     "id": "RnHkMn6kQXk",
+     "title": "Virginia vs. SMU Condensed Game | 2026-27 ACC Women’s Basketball",
+     "published": "2026-11-30T01:26:22+00:00",
+     "views": 1419,
+     "dur": "11:50"
+    },
+    {
+     "id": "InbPDuFJ0IU",
+     "title": "Virginia vs. SMU Game Highlights | 2026-27 ACC Women’s Basketball",
+     "published": "2026-11-30T01:24:10+00:00",
+     "views": 817,
+     "dur": "9:05"
+    },
+    {
+     "id": "hLbgJNQRMbY",
+     "title": "Stanford QB Davis Warren Highlights vs. SMU",
+     "published": "2026-11-29T00:57:22+00:00",
+     "dur": "2:36",
+     "views": 35
+    },
+    {
+     "id": "bOLtsxa6MM0",
+     "title": "SMU QB Kevin Jennings Highlights vs. Stanford",
+     "published": "2026-11-29T00:55:16+00:00",
+     "dur": "2:31",
+     "views": 20
+    },
+    {
+     "id": "C2slPmRwGyU",
+     "title": "SMU vs. Stanford Condensed Game | 2026 ACC Football",
+     "published": "2026-11-29T00:45:01+00:00",
+     "dur": "24:59",
+     "views": 52
+    },
+    {
+     "id": "90E7_5MOc4A",
+     "title": "SMU vs. Stanford Game Highlights | 2026 ACC Football",
+     "published": "2026-11-29T00:26:24+00:00",
+     "views": 17
+    },
+    {
+     "id": "4chvqnbsFzA",
+     "title": "LSU vs. SMU Game Highlights | 2026-27 ACC Men's Basketball",
+     "published": "2026-11-27T03:16:21+00:00",
+     "dur": "3:06",
+     "views": 3859
+    },
+    {
+     "id": "IG7YjNlRKKI",
+     "title": "Utah State vs. SMU Game Highlights | 2026-27 ACC Men's Basketball",
+     "published": "2026-11-26T03:02:54+00:00",
+     "dur": "2:48",
+     "views": 877
+    },
+    {
+     "id": "gRw69KQk-Mg",
+     "title": "Grand Canyon vs. SMU Full Game Replay | 2026-27 ACC Women's Basketball",
+     "published": "2026-11-24T17:00:31+00:00",
+     "dur": "1:19:12",
+     "views": 828
+    },
+    {
+     "id": "KKHjXzLU1Zo",
+     "title": "South Alabama vs. SMU Full Game Replay | 2026-27 ACC Men’s Basketball",
+     "published": "2026-11-22T17:00:36+00:00",
+     "dur": "59:36",
+     "views": 318
+    },
+    {
+     "id": "wS1um04Xgm0",
+     "title": "SMU vs. Notre Dame Game Highlights | 2026 ACC Football",
+     "published": "2026-11-22T04:13:09+00:00",
+     "dur": "2:57",
+     "views": 98
+    },
+    {
+     "id": "hjvtksmmoHc",
+     "title": "Grand Canyon vs. SMU Condensed Game | 2026-27 ACC Women's Basketball",
+     "published": "2026-11-22T01:36:16+00:00",
+     "dur": "10:37",
+     "views": 76
+    }
+   ]
+  },
+  {
+   "key": "locked-on-acc",
+   "name": "Locked On ACC",
+   "url": "https://www.youtube.com/@LockedOnACC",
+   "broad": true,
+   "videos": [
+    {
+     "id": "1LlnMaR_kD4",
+     "title": "WEEK 10 ACC RECAP: Miami Comes Up Short in South Bend, SMU Offense EXPLODES vs. Virginia Tech",
+     "published": "2026-11-10T00:00:09+00:00",
+     "dur": "32:33",
+     "views": 1586
+    },
+    {
+     "id": "qa99l4IcFfQ",
+     "title": "ACC WEEK 10 PREVIEW: SMU & Virginia Tech CLASH as Miami TRAVELS to Notre Dame for MONSTER SHOWDOWN",
+     "published": "2026-11-06T00:00:10+00:00",
+     "dur": "33:25",
+     "views": 3064
+    },
+    {
+     "id": "2WjiqbydpwI",
+     "title": "WEEK 8 ACC PREVIEW: Miami Hurricanes Look to DOMINATE Pitt, SMU-Cal, GT-BC, UNC-Cuse",
+     "published": "2026-10-23T15:15:09+00:00",
+     "dur": "29:24"
+    },
+    {
+     "id": "j5GxNVB6dog",
+     "title": "MIDSEASON TIERS: Miami, Wake Forest, SMU CLIMB ACC Football Rankings as Clemson, Louisville FALL",
+     "published": "2026-10-21T02:00:10+00:00",
+     "dur": "33:53"
+    }
+   ]
+  },
+  {
+   "key": "wfaa",
+   "name": "WFAA",
+   "url": "https://www.youtube.com/@Wfaa8",
+   "broad": true,
+   "videos": [
+    {
+     "id": "c5ak-NnMNHc",
+     "title": "SMU Men's Basketball Starts 3-0 🔥 Coach Andy Enfield Joins | Ultimate Dallas Sports Show",
+     "published": "2026-11-11T19:00:26+00:00",
+     "dur": "16:03",
+     "nomax": true
+    },
+    {
+     "id": "ODYynUVm5-U",
+     "title": "Former SMU coach June Jones dies at 73",
+     "published": "2026-10-30T04:27:10+00:00",
+     "nomax": true
+    }
+   ]
+  },
+  {
+   "key": "fox4",
+   "name": "FOX 4 Dallas-Fort Worth",
+   "url": "https://www.youtube.com/@fox4news",
+   "broad": true,
+   "videos": [
+    {
+     "id": "Occ81EzTcVE",
+     "title": "Ranked SMU Mustangs gear up for ACC homecoming game",
+     "published": "2026-11-12T17:02:03+00:00",
+     "dur": "3:31"
+    }
+   ]
+  },
+  {
+   "key": "nbcdfw",
+   "name": "NBC DFW",
+   "url": "https://www.youtube.com/@nbcdfw",
+   "broad": true,
+   "videos": []
+  },
+  {
+   "key": "cbstexas",
+   "name": "CBS Texas",
+   "url": "https://www.youtube.com/@CBSTexas",
+   "broad": true,
+   "videos": []
+  },
+  {
+   "key": "dallasnews",
+   "name": "The Dallas Morning News",
+   "url": "https://www.youtube.com/@dallasnews",
+   "broad": true,
+   "videos": []
+  },
+  {
+   "key": "1053thefan",
+   "name": "105.3 The Fan",
+   "url": "https://www.youtube.com/@1053TheFan",
+   "broad": true,
+   "videos": []
+  }
+ ],
+ "new": [
+  {
+   "key": "pony-up-productions",
+   "id": "ylOAfbUykdM"
+  },
+  {
+   "key": "on-the-pony-express",
+   "id": "APMu8IeDwUI"
+  },
+  {
+   "key": "on-the-pony-express",
+   "id": "OCGFrtVdOTM"
+  },
+  {
+   "key": "on-the-pony-express",
+   "id": "oyC2PHk8ZHs"
+  },
+  {
+   "key": "locked-on-smu",
+   "id": "qfN3vwzea0k"
+  },
+  {
+   "key": "smu-mustangs",
+   "id": "CDbTHL9QeKY"
+  },
+  {
+   "key": "smu-mustangs",
+   "id": "YAM-cOc97bk"
+  },
+  {
+   "key": "acc-digital-network",
+   "id": "RnHkMn6kQXk"
+  },
+  {
+   "key": "acc-digital-network",
+   "id": "InbPDuFJ0IU"
+  },
+  {
+   "key": "locked-on-smu",
+   "id": "6C8sBVrhfXE"
+  },
+  {
+   "key": "smu-mustangs",
+   "id": "PzX459oiJv0"
+  },
+  {
+   "key": "mustang-mood",
+   "id": "ipOxjUIFF8E"
+  }
+ ]
 }
